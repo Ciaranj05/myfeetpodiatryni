@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { Menu, Phone, X } from "lucide-react";
 import { useState } from "react";
@@ -20,7 +21,7 @@ function BookingLink({
       target="_blank"
       rel="noreferrer"
       className={cn(
-        "inline-flex h-10 items-center justify-center rounded-lg bg-primary px-4 text-sm font-semibold text-primary-foreground shadow-sm transition hover:bg-[#697866] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+        "inline-flex h-10 items-center justify-center rounded-lg bg-primary px-4 text-sm font-semibold text-primary-foreground shadow-sm transition hover:bg-[#579f99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
         className,
       )}
     >
@@ -40,20 +41,17 @@ export function SiteHeader() {
       >
         Skip to content
       </a>
-      <header className="sticky top-0 z-50 border-b border-border/80 bg-[#faf8f5]/92 backdrop-blur-xl">
+      <header className="sticky top-0 z-50 border-b border-border/80 bg-[#f5fbfb]/92 backdrop-blur-xl">
         <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8">
-          <Link href="/" className="group flex items-center gap-3">
-            <span className="flex size-11 items-center justify-center rounded-lg border border-[#d9d3c8] bg-white text-lg font-semibold text-primary shadow-sm">
-              MF
-            </span>
-            <span className="leading-tight">
-              <span className="block font-heading text-xl text-foreground">
-                My Feet
-              </span>
-              <span className="block text-xs uppercase tracking-[0.28em] text-muted-foreground">
-                Podiatry
-              </span>
-            </span>
+          <Link href="/" className="group flex items-center">
+            <Image
+              src="/brand/myfeet-logo-color.svg"
+              alt="My Feet Podiatry"
+              className="h-12 w-auto sm:h-14"
+              width={195}
+              height={60}
+              priority
+            />
           </Link>
 
           <nav className="hidden items-center gap-8 lg:flex" aria-label="Main navigation">
@@ -133,17 +131,23 @@ export function SiteHeader() {
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-border bg-[#262626] pb-24 text-white lg:pb-0">
+    <footer className="border-t border-border bg-[#4d555b] pb-24 text-white lg:pb-0">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 sm:px-8 lg:grid-cols-[1.2fr_0.8fr_0.8fr]">
         <div>
-          <p className="font-heading text-3xl">My Feet Podiatry</p>
+          <Image
+            src="/brand/myfeet-logo-white.svg"
+            alt="My Feet Podiatry"
+            className="h-16 w-auto"
+            width={195}
+            height={60}
+          />
           <p className="mt-4 max-w-md text-sm leading-7 text-white/72">
             Expert foot and lower limb care in Ballymena, helping you stay active,
             comfortable and doing the things you love.
           </p>
         </div>
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[#d9d3c8]">
+          <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[#d7efed]">
             Visit
           </p>
           <address className="mt-4 not-italic text-sm leading-7 text-white/72">
@@ -157,7 +161,7 @@ export function SiteFooter() {
           </address>
         </div>
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[#d9d3c8]">
+          <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[#d7efed]">
             Book
           </p>
           <div className="mt-4 grid gap-2 text-sm text-white/72">
@@ -171,7 +175,7 @@ export function SiteFooter() {
               href={clinic.bookingUrl}
               target="_blank"
               rel="noreferrer"
-              className="font-semibold text-white hover:text-[#d9d3c8]"
+              className="font-semibold text-white hover:text-[#d7efed]"
             >
               Book online
             </a>
