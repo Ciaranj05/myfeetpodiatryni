@@ -126,8 +126,11 @@ export function BookingButton({
 export function Hero() {
   return (
     <section className="relative flex min-h-[calc(100svh-5rem)] items-center overflow-hidden border-b border-border bg-[#c9eeec] px-5 py-16 sm:px-8 lg:py-24">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_15%,rgba(255,255,255,0.72),transparent_32%),radial-gradient(circle_at_82%_20%,rgba(255,255,238,0.62),transparent_30%),linear-gradient(135deg,#d9f5f3_0%,#afe1df_48%,#eef8ed_100%)]" />
-      <div className="absolute inset-0 opacity-35 [background-image:repeating-linear-gradient(112deg,transparent_0,transparent_34px,rgba(255,255,255,0.55)_35px,transparent_38px)]" />
+      <div className="myfeet-motion-graphic" aria-hidden="true">
+        <span className="myfeet-motion-graphic__wash" />
+        <span className="myfeet-motion-graphic__streaks" />
+        <span className="myfeet-motion-graphic__veil" />
+      </div>
       <div className="relative z-10 mx-auto flex w-full max-w-5xl flex-col items-center text-center">
         <Reveal className="flex flex-col items-center">
           <Image
