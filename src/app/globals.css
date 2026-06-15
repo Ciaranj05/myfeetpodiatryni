@@ -155,14 +155,15 @@ body {
   inset: 0;
   overflow: hidden;
   background:
-    linear-gradient(108deg, #d9f5f3 0%, #b7e4e2 42%, #eef8ed 100%),
+    linear-gradient(108deg, #d9f5f3 0%, #b7e4e2 40%, #fff8e8 72%, #eef8ed 100%),
     #c9eeec;
+  animation: myfeet-background-breathe 52s ease-in-out infinite alternate;
 }
 
 .myfeet-motion-graphic__wash,
 .myfeet-motion-graphic__ambient,
 .myfeet-motion-graphic__streaks,
-.myfeet-motion-graphic__particle,
+.myfeet-motion-graphic__spotlight,
 .myfeet-motion-graphic__veil {
   position: absolute;
   inset: -18%;
@@ -173,26 +174,26 @@ body {
 .myfeet-motion-graphic__wash {
   z-index: 1;
   background:
-    radial-gradient(ellipse at 16% 20%, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.32) 24%, transparent 52%),
-    radial-gradient(ellipse at 82% 18%, rgba(255, 253, 229, 0.82) 0%, rgba(255, 253, 229, 0.34) 25%, transparent 50%),
-    radial-gradient(ellipse at 46% 78%, rgba(88, 181, 180, 0.46) 0%, rgba(88, 181, 180, 0.2) 30%, transparent 60%),
+    radial-gradient(ellipse at 16% 20%, rgba(255, 255, 255, 0.76) 0%, rgba(255, 255, 255, 0.32) 25%, transparent 54%),
+    radial-gradient(ellipse at 82% 18%, rgba(255, 251, 229, 0.72) 0%, rgba(255, 251, 229, 0.3) 28%, transparent 55%),
+    radial-gradient(ellipse at 46% 78%, rgba(109, 184, 178, 0.4) 0%, rgba(109, 184, 178, 0.17) 32%, transparent 62%),
     linear-gradient(140deg, rgba(255, 255, 255, 0.42), transparent 42%);
   filter: blur(3px);
-  opacity: 0.92;
+  opacity: 0.82;
   transform: translate3d(-2%, -1%, 0) scale(1.05);
-  animation: myfeet-wash-drift 24s ease-in-out infinite alternate;
+  animation: myfeet-wash-drift 44s ease-in-out infinite alternate;
 }
 
 .myfeet-motion-graphic__ambient {
   z-index: 2;
   background:
-    radial-gradient(ellipse at 8% 78%, rgba(255, 249, 222, 0.62) 0%, rgba(255, 249, 222, 0.28) 19%, transparent 42%),
-    radial-gradient(ellipse at 82% 76%, rgba(255, 255, 239, 0.58) 0%, rgba(255, 255, 239, 0.24) 21%, transparent 45%),
-    radial-gradient(ellipse at 72% 40%, rgba(217, 245, 243, 0.64) 0%, rgba(217, 245, 243, 0.26) 24%, transparent 52%);
-  filter: blur(10px);
-  opacity: 0.8;
+    radial-gradient(ellipse at 8% 78%, rgba(255, 246, 218, 0.54) 0%, rgba(255, 246, 218, 0.24) 22%, transparent 48%),
+    radial-gradient(ellipse at 82% 76%, rgba(255, 255, 242, 0.5) 0%, rgba(255, 255, 242, 0.2) 24%, transparent 50%),
+    radial-gradient(ellipse at 72% 40%, rgba(226, 249, 247, 0.58) 0%, rgba(226, 249, 247, 0.22) 26%, transparent 56%);
+  filter: blur(16px);
+  opacity: 0.72;
   transform: translate3d(0, 0, 0) scale(1.06);
-  animation: myfeet-ambient-shift 32s ease-in-out infinite alternate;
+  animation: myfeet-ambient-shift 58s ease-in-out infinite alternate;
 }
 
 .myfeet-motion-graphic__streaks {
@@ -202,142 +203,118 @@ body {
       112deg,
       transparent 0,
       transparent 34px,
-      rgba(255, 255, 255, 0.38) 36px,
+      rgba(255, 255, 255, 0.34) 36px,
       transparent 40px
     ),
-    linear-gradient(112deg, transparent 8%, rgba(255, 255, 255, 0.4) 46%, transparent 62%);
+    linear-gradient(112deg, transparent 8%, rgba(255, 255, 255, 0.34) 46%, transparent 62%);
   mix-blend-mode: screen;
-  opacity: 0.62;
+  opacity: 0.58;
   transform: translate3d(4%, -4%, 0) rotate(0.001deg);
-  animation: myfeet-streak-drift 16s ease-in-out infinite alternate;
+  animation: myfeet-streak-drift 18s ease-in-out infinite alternate;
 }
 
-.myfeet-motion-graphic__particle {
+.myfeet-motion-graphic__spotlight {
   inset: auto;
   z-index: 5;
-  width: clamp(3.6rem, 6.8vw, 8.8rem);
-  height: clamp(0.34rem, 0.6vw, 0.68rem);
-  border-radius: 999px;
+  width: clamp(22rem, 48vw, 58rem);
+  height: clamp(16rem, 38vw, 46rem);
+  border-radius: 50%;
   background:
-    linear-gradient(90deg, transparent 0%, rgba(255, 255, 242, 0.22) 12%, rgba(255, 255, 242, 0.9) 46%, rgba(255, 255, 242, 0.42) 66%, transparent 100%);
-  filter: blur(3px);
-  opacity: 0.72;
-  box-shadow: 0 0 28px rgba(255, 255, 230, 0.72);
+    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 247, 0.78) 0%, rgba(255, 255, 247, 0.32) 24%, rgba(214, 247, 244, 0.18) 44%, transparent 70%);
+  filter: blur(110px);
+  mix-blend-mode: screen;
+  opacity: 0.48;
   transform: translate3d(0, 0, 0) scale(1);
   will-change: transform, opacity;
 }
 
-.myfeet-motion-graphic__particle::before {
+.myfeet-motion-graphic__spotlight::before {
   position: absolute;
-  top: 50%;
-  left: 42%;
-  width: 0.72rem;
-  height: 0.72rem;
+  inset: 18% 9%;
   border-radius: 999px;
-  background: rgba(255, 255, 244, 0.98);
-  box-shadow: 0 0 26px rgba(255, 255, 238, 0.92);
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(255, 254, 238, 0.5) 0%, rgba(255, 254, 238, 0.18) 34%, transparent 72%);
   content: "";
-  transform: translate(-50%, -50%);
+  filter: blur(54px);
 }
 
-.myfeet-motion-graphic__particle::after {
+.myfeet-motion-graphic__spotlight::after {
   position: absolute;
-  top: 50%;
-  right: 12%;
-  width: 42%;
-  height: 1px;
+  inset: 26% -12%;
   border-radius: 999px;
-  background: rgba(255, 255, 248, 0.72);
-  box-shadow: 0 0 18px rgba(255, 255, 238, 0.7);
+  background:
+    linear-gradient(90deg, transparent 0%, rgba(255, 255, 246, 0.42) 36%, rgba(255, 255, 246, 0.18) 58%, transparent 100%);
   content: "";
-  transform: translateY(-50%);
+  filter: blur(38px);
+  transform: rotate(-14deg);
 }
 
-.myfeet-motion-graphic__particle--1 {
-  left: 7%;
-  top: 78%;
-  animation: myfeet-particle-wind-a 6.8s linear infinite -4.8s;
+.myfeet-motion-graphic__spotlight--1 {
+  left: -14%;
+  top: 6%;
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 248, 0.82) 0%, rgba(255, 255, 248, 0.34) 23%, rgba(205, 245, 243, 0.2) 48%, transparent 72%);
+  animation: myfeet-spotlight-sweep-a 6s ease-in-out infinite alternate;
 }
 
-.myfeet-motion-graphic__particle--2 {
-  left: 15%;
-  top: 52%;
-  width: clamp(2.8rem, 4.8vw, 6rem);
-  animation: myfeet-particle-wind-b 7.6s linear infinite -2.1s;
+.myfeet-motion-graphic__spotlight--2 {
+  right: -18%;
+  top: 2%;
+  width: clamp(26rem, 54vw, 66rem);
+  height: clamp(18rem, 42vw, 52rem);
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(255, 247, 222, 0.72) 0%, rgba(255, 247, 222, 0.3) 25%, rgba(255, 255, 245, 0.16) 50%, transparent 74%);
+  filter: blur(150px);
+  opacity: 0.42;
+  animation: myfeet-spotlight-sweep-b 8s ease-in-out infinite alternate -2.8s;
 }
 
-.myfeet-motion-graphic__particle--3 {
-  left: 22%;
-  top: 70%;
-  opacity: 0.6;
-  animation: myfeet-particle-wind-c 6.2s linear infinite -5.6s;
-}
-
-.myfeet-motion-graphic__particle--4 {
-  left: 34%;
-  top: 30%;
-  width: clamp(2.6rem, 4.2vw, 5.3rem);
-  opacity: 0.58;
-  animation: myfeet-particle-wind-a 8.4s linear infinite -3.3s;
-}
-
-.myfeet-motion-graphic__particle--5 {
-  left: 42%;
-  top: 62%;
-  opacity: 0.54;
-  animation: myfeet-particle-wind-b 7.1s linear infinite -6.1s;
-}
-
-.myfeet-motion-graphic__particle--6 {
-  left: 52%;
-  top: 23%;
-  width: clamp(3rem, 5vw, 6.4rem);
-  animation: myfeet-particle-wind-c 8.8s linear infinite -1.4s;
-}
-
-.myfeet-motion-graphic__particle--7 {
-  left: 62%;
-  top: 74%;
-  opacity: 0.68;
-  animation: myfeet-particle-wind-a 6.5s linear infinite -2.8s;
-}
-
-.myfeet-motion-graphic__particle--8 {
-  left: 73%;
-  top: 43%;
-  width: clamp(2.7rem, 4.4vw, 5.6rem);
-  opacity: 0.58;
-  animation: myfeet-particle-wind-b 7.9s linear infinite -5.4s;
-}
-
-.myfeet-motion-graphic__particle--9 {
-  right: 12%;
-  top: 70%;
-  opacity: 0.62;
-  animation: myfeet-particle-wind-c 6.9s linear infinite -4.2s;
-}
-
-.myfeet-motion-graphic__particle--10 {
-  right: 7%;
-  top: 32%;
-  width: clamp(2.5rem, 4vw, 5.1rem);
-  opacity: 0.52;
-  animation: myfeet-particle-wind-a 8.2s linear infinite -7.2s;
-}
-
-.myfeet-motion-graphic__particle--11 {
-  right: 22%;
-  top: 17%;
-  opacity: 0.46;
-  animation: myfeet-particle-wind-b 9s linear infinite -2.6s;
-}
-
-.myfeet-motion-graphic__particle--12 {
-  left: 10%;
-  top: 24%;
-  width: clamp(2.4rem, 3.8vw, 4.9rem);
+.myfeet-motion-graphic__spotlight--3 {
+  left: 20%;
+  bottom: -24%;
+  width: clamp(24rem, 50vw, 64rem);
+  height: clamp(18rem, 40vw, 50rem);
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(189, 238, 239, 0.62) 0%, rgba(189, 238, 239, 0.26) 28%, rgba(255, 255, 250, 0.16) 52%, transparent 76%);
+  filter: blur(130px);
   opacity: 0.5;
-  animation: myfeet-particle-wind-c 7.4s linear infinite -6.8s;
+  animation: myfeet-spotlight-sweep-c 10s ease-in-out infinite alternate -5s;
+}
+
+.myfeet-motion-graphic__spotlight--4 {
+  right: 10%;
+  bottom: -20%;
+  width: clamp(20rem, 42vw, 54rem);
+  height: clamp(18rem, 36vw, 46rem);
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(255, 241, 220, 0.56) 0%, rgba(255, 241, 220, 0.24) 28%, rgba(255, 255, 244, 0.14) 50%, transparent 76%);
+  filter: blur(140px);
+  opacity: 0.42;
+  animation: myfeet-spotlight-sweep-d 12s ease-in-out infinite alternate -7s;
+}
+
+.myfeet-motion-graphic__spotlight--5 {
+  left: 42%;
+  top: -26%;
+  width: clamp(18rem, 38vw, 48rem);
+  height: clamp(16rem, 34vw, 42rem);
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(233, 255, 253, 0.66) 0%, rgba(233, 255, 253, 0.26) 30%, rgba(255, 255, 255, 0.14) 52%, transparent 78%);
+  filter: blur(120px);
+  opacity: 0.4;
+  animation: myfeet-spotlight-sweep-e 14s ease-in-out infinite alternate -4s;
+}
+
+.myfeet-motion-graphic__spotlight--6 {
+  left: -18%;
+  bottom: 10%;
+  width: clamp(20rem, 44vw, 56rem);
+  height: clamp(14rem, 30vw, 40rem);
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 248, 0.64) 0%, rgba(255, 255, 248, 0.24) 28%, rgba(195, 239, 240, 0.18) 52%, transparent 78%);
+  filter: blur(132px);
+  opacity: 0.44;
+  animation: myfeet-spotlight-sweep-f 9s ease-in-out infinite alternate -6.2s;
 }
 
 .myfeet-motion-graphic__veil {
@@ -355,6 +332,18 @@ body {
   }
   to {
     transform: translate3d(3%, 2%, 0) scale(1.12);
+  }
+}
+
+@keyframes myfeet-background-breathe {
+  0% {
+    filter: hue-rotate(0deg) saturate(1);
+  }
+  50% {
+    filter: hue-rotate(-4deg) saturate(1.04);
+  }
+  100% {
+    filter: hue-rotate(3deg) saturate(0.98);
   }
 }
 
@@ -376,54 +365,93 @@ body {
   }
 }
 
-@keyframes myfeet-particle-wind-a {
+@keyframes myfeet-spotlight-sweep-a {
   0% {
-    opacity: 0;
-    transform: translate3d(-110px, 58px, 0) rotate(116deg) scale(0.72);
+    opacity: 0.32;
+    transform: translate3d(-12vw, 10vh, 0) rotate(-10deg) scale(0.94);
   }
-  12% {
-    opacity: 0.78;
-  }
-  74% {
-    opacity: 0.66;
+  45% {
+    opacity: 0.58;
+    transform: translate3d(18vw, -6vh, 0) rotate(7deg) scale(1.08);
   }
   100% {
-    opacity: 0;
-    transform: translate3d(250px, -152px, 0) rotate(122deg) scale(1.04);
+    opacity: 0.42;
+    transform: translate3d(34vw, 14vh, 0) rotate(15deg) scale(1.16);
   }
 }
 
-@keyframes myfeet-particle-wind-b {
+@keyframes myfeet-spotlight-sweep-b {
   0% {
-    opacity: 0;
-    transform: translate3d(-88px, 34px, 0) rotate(112deg) scale(0.68);
+    opacity: 0.26;
+    transform: translate3d(12vw, -4vh, 0) rotate(8deg) scale(1.12);
   }
-  10% {
-    opacity: 0.68;
+  52% {
+    opacity: 0.52;
+    transform: translate3d(-18vw, 18vh, 0) rotate(-7deg) scale(0.96);
   }
-  78% {
+  100% {
+    opacity: 0.34;
+    transform: translate3d(-36vw, 6vh, 0) rotate(-16deg) scale(1.08);
+  }
+}
+
+@keyframes myfeet-spotlight-sweep-c {
+  0% {
+    opacity: 0.3;
+    transform: translate3d(-6vw, 16vh, 0) rotate(-6deg) scale(1);
+  }
+  48% {
     opacity: 0.56;
+    transform: translate3d(16vw, -14vh, 0) rotate(8deg) scale(1.18);
   }
   100% {
-    opacity: 0;
-    transform: translate3d(285px, -94px, 0) rotate(126deg) scale(1.08);
+    opacity: 0.38;
+    transform: translate3d(30vw, -2vh, 0) rotate(14deg) scale(0.98);
   }
 }
 
-@keyframes myfeet-particle-wind-c {
+@keyframes myfeet-spotlight-sweep-d {
   0% {
-    opacity: 0;
-    transform: translate3d(-132px, 12px, 0) rotate(108deg) scale(0.7);
+    opacity: 0.24;
+    transform: translate3d(10vw, 12vh, 0) rotate(12deg) scale(0.98);
   }
-  14% {
-    opacity: 0.72;
-  }
-  72% {
-    opacity: 0.6;
+  50% {
+    opacity: 0.48;
+    transform: translate3d(-12vw, -16vh, 0) rotate(-4deg) scale(1.16);
   }
   100% {
-    opacity: 0;
-    transform: translate3d(220px, -38px, 0) rotate(118deg) scale(1);
+    opacity: 0.34;
+    transform: translate3d(-30vw, -8vh, 0) rotate(-13deg) scale(1.04);
+  }
+}
+
+@keyframes myfeet-spotlight-sweep-e {
+  0% {
+    opacity: 0.24;
+    transform: translate3d(-10vw, -8vh, 0) rotate(-8deg) scale(0.94);
+  }
+  44% {
+    opacity: 0.46;
+    transform: translate3d(8vw, 18vh, 0) rotate(5deg) scale(1.12);
+  }
+  100% {
+    opacity: 0.32;
+    transform: translate3d(24vw, 34vh, 0) rotate(12deg) scale(1.04);
+  }
+}
+
+@keyframes myfeet-spotlight-sweep-f {
+  0% {
+    opacity: 0.26;
+    transform: translate3d(-12vw, 8vh, 0) rotate(6deg) scale(1.04);
+  }
+  50% {
+    opacity: 0.5;
+    transform: translate3d(18vw, -18vh, 0) rotate(-10deg) scale(1.18);
+  }
+  100% {
+    opacity: 0.34;
+    transform: translate3d(38vw, -4vh, 0) rotate(-18deg) scale(1);
   }
 }
 
@@ -431,12 +459,13 @@ body {
   .myfeet-motion-graphic__wash,
   .myfeet-motion-graphic__ambient,
   .myfeet-motion-graphic__streaks,
-  .myfeet-motion-graphic__particle {
+  .myfeet-motion-graphic__spotlight,
+  .myfeet-motion-graphic {
     animation: none;
     transform: none;
   }
 
-  .myfeet-motion-graphic__particle {
-    opacity: 0.18;
+  .myfeet-motion-graphic__spotlight {
+    opacity: 0.22;
   }
 }

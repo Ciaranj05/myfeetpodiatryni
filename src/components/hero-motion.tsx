@@ -31,10 +31,10 @@ export function HeroMotion() {
         <span className="myfeet-motion-graphic__wash" />
         <span className="myfeet-motion-graphic__ambient" />
         <span className="myfeet-motion-graphic__streaks" />
-        {Array.from({ length: 12 }).map((_, index) => (
+        {Array.from({ length: 6 }).map((_, index) => (
           <span
             key={index}
-            className={`myfeet-motion-graphic__particle myfeet-motion-graphic__particle--${index + 1}`}
+            className={`myfeet-motion-graphic__spotlight myfeet-motion-graphic__spotlight--${index + 1}`}
           />
         ))}
         <span className="myfeet-motion-graphic__veil" />
