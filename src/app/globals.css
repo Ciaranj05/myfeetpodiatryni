@@ -170,6 +170,7 @@ body {
 }
 
 .myfeet-motion-graphic__wash {
+  z-index: 1;
   background:
     radial-gradient(ellipse at 18% 22%, rgba(255, 255, 255, 0.78) 0%, rgba(255, 255, 255, 0.34) 24%, transparent 50%),
     radial-gradient(ellipse at 78% 18%, rgba(255, 252, 228, 0.8) 0%, rgba(255, 252, 228, 0.36) 24%, transparent 48%),
@@ -182,6 +183,7 @@ body {
 }
 
 .myfeet-motion-graphic__streaks {
+  z-index: 2;
   background:
     repeating-linear-gradient(
       112deg,
@@ -199,41 +201,52 @@ body {
 
 .myfeet-motion-graphic__sphere {
   inset: auto;
-  width: clamp(9rem, 16vw, 18rem);
+  z-index: 3;
+  width: clamp(12rem, 18vw, 22rem);
   aspect-ratio: 1;
   border-radius: 999px;
   background:
-    radial-gradient(circle at 44% 38%, rgba(255, 255, 246, 0.92), rgba(255, 255, 246, 0.42) 42%, rgba(255, 255, 246, 0) 72%);
-  filter: blur(12px);
-  mix-blend-mode: screen;
-  opacity: 0.52;
+    radial-gradient(circle at 42% 38%, rgba(255, 255, 248, 0.98) 0%, rgba(255, 255, 248, 0.78) 26%, rgba(252, 244, 218, 0.44) 52%, rgba(252, 244, 218, 0) 76%);
+  filter: blur(8px);
+  opacity: 0.72;
+  box-shadow: 0 0 90px rgba(255, 255, 238, 0.42);
   transform: translate3d(0, 0, 0) scale(1);
+  will-change: transform, opacity;
 }
 
 .myfeet-motion-graphic__sphere--one {
-  left: 8%;
-  bottom: 16%;
-  animation: myfeet-sphere-one 24s ease-in-out infinite alternate;
+  left: 4%;
+  bottom: 11%;
+  animation: myfeet-sphere-one 13s ease-in-out infinite alternate;
 }
 
 .myfeet-motion-graphic__sphere--two {
-  right: 13%;
-  bottom: 12%;
-  width: clamp(11rem, 20vw, 23rem);
-  opacity: 0.44;
-  animation: myfeet-sphere-two 28s ease-in-out infinite alternate;
+  right: 10%;
+  bottom: 7%;
+  width: clamp(15rem, 24vw, 29rem);
+  opacity: 0.62;
+  animation: myfeet-sphere-two 16s ease-in-out infinite alternate;
 }
 
 .myfeet-motion-graphic__sphere--three {
-  right: 5%;
-  top: 20%;
-  width: clamp(7rem, 12vw, 14rem);
-  opacity: 0.34;
-  animation: myfeet-sphere-three 22s ease-in-out infinite alternate;
+  right: 4%;
+  top: 19%;
+  width: clamp(9rem, 13vw, 16rem);
+  opacity: 0.38;
+  animation: myfeet-sphere-three 12s ease-in-out infinite alternate;
+}
+
+.myfeet-motion-graphic__sphere--four {
+  left: 28%;
+  top: 15%;
+  width: clamp(8rem, 11vw, 13rem);
+  opacity: 0.28;
+  animation: myfeet-sphere-four 15s ease-in-out infinite alternate;
 }
 
 .myfeet-motion-graphic__veil {
   inset: 0;
+  z-index: 4;
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.1), transparent 28%, rgba(105, 184, 178, 0.18)),
     linear-gradient(90deg, rgba(255, 255, 255, 0.12), transparent 30%, rgba(255, 255, 255, 0.2));
@@ -259,28 +272,45 @@ body {
 
 @keyframes myfeet-sphere-one {
   from {
-    transform: translate3d(-14%, 10%, 0) scale(0.88);
+    opacity: 0.42;
+    transform: translate3d(-22%, 12%, 0) scale(0.82);
   }
   to {
-    transform: translate3d(18%, -9%, 0) scale(1.08);
+    opacity: 0.84;
+    transform: translate3d(38%, -22%, 0) scale(1.12);
   }
 }
 
 @keyframes myfeet-sphere-two {
   from {
-    transform: translate3d(12%, 8%, 0) scale(1);
+    opacity: 0.48;
+    transform: translate3d(16%, 10%, 0) scale(0.94);
   }
   to {
-    transform: translate3d(-18%, -12%, 0) scale(1.14);
+    opacity: 0.76;
+    transform: translate3d(-34%, -18%, 0) scale(1.16);
   }
 }
 
 @keyframes myfeet-sphere-three {
   from {
-    transform: translate3d(8%, -10%, 0) scale(0.92);
+    opacity: 0.22;
+    transform: translate3d(10%, -14%, 0) scale(0.86);
   }
   to {
-    transform: translate3d(-10%, 12%, 0) scale(1.05);
+    opacity: 0.52;
+    transform: translate3d(-28%, 18%, 0) scale(1.08);
+  }
+}
+
+@keyframes myfeet-sphere-four {
+  from {
+    opacity: 0.18;
+    transform: translate3d(-18%, -8%, 0) scale(0.84);
+  }
+  to {
+    opacity: 0.42;
+    transform: translate3d(24%, 22%, 0) scale(1.04);
   }
 }
 

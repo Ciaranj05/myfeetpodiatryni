@@ -33,6 +33,7 @@ export function HeroMotion() {
         <span className="myfeet-motion-graphic__sphere myfeet-motion-graphic__sphere--one" />
         <span className="myfeet-motion-graphic__sphere myfeet-motion-graphic__sphere--two" />
         <span className="myfeet-motion-graphic__sphere myfeet-motion-graphic__sphere--three" />
+        <span className="myfeet-motion-graphic__sphere myfeet-motion-graphic__sphere--four" />
         <span className="myfeet-motion-graphic__veil" />
       </motion.div>
 
