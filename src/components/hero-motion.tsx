@@ -6,19 +6,23 @@ import { motion, useReducedMotion } from "framer-motion";
 
 import { clinic, imageLibrary } from "@/lib/content";
 
-const ease = [0.22, 1, 0.36, 1] as const;
+const heroEase = [0.16, 1, 0.3, 1] as const;
 
 export function HeroMotion() {
   const reduceMotion = useReducedMotion();
 
-  const itemInitial = reduceMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: 26 };
-  const cardInitial = reduceMotion
-    ? { opacity: 1, y: 0, scale: 1, clipPath: "inset(0% 0% 0% 0% round 0.5rem)" }
-    : { opacity: 0, y: 30, scale: 0.985, clipPath: "inset(10% 8% 10% 8% round 0.5rem)" };
-  const imageInitial = reduceMotion ? { scale: 1 } : { scale: 1.06 };
+  const heroInitial = reduceMotion ? false : { opacity: 0 };
+  const fadeUpInitial = reduceMotion ? false : { opacity: 0, y: 24 };
+  const visualInitial = reduceMotion ? false : { opacity: 0, scale: 1.04 };
+  const imageInitial = reduceMotion ? false : { scale: 1.06 };
 
   return (
-    <section className="relative flex min-h-[calc(100svh-5rem)] items-center overflow-hidden border-b border-border bg-[#c9eeec] px-5 py-16 sm:px-8 lg:py-20">
+    <motion.section
+      initial={heroInitial}
+      animate={{ opacity: 1 }}
+      transition={{ duration: reduceMotion ? 0 : 0.6, ease: "easeOut" }}
+      className="relative flex min-h-[calc(100svh-5rem)] items-center overflow-hidden border-b border-border bg-[#c9eeec] px-5 py-16 sm:px-8 lg:py-20"
+    >
       <div className="myfeet-motion-graphic" aria-hidden="true">
         <span className="myfeet-motion-graphic__wash" />
         <span className="myfeet-motion-graphic__streaks" />
@@ -26,25 +30,11 @@ export function HeroMotion() {
       </div>
 
       <div className="relative z-10 mx-auto grid w-full max-w-7xl gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
-        <motion.div
-          initial="hidden"
-          animate="show"
-          variants={{
-            hidden: {},
-            show: {
-              transition: reduceMotion
-                ? { staggerChildren: 0 }
-                : { staggerChildren: 0.14, delayChildren: 0.08 },
-            },
-          }}
-          className="flex flex-col items-center text-center lg:items-start lg:text-left"
-        >
+        <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
           <motion.div
-            variants={{
-              hidden: itemInitial,
-              show: { opacity: 1, y: 0 },
-            }}
-            transition={{ duration: reduceMotion ? 0 : 0.72, ease }}
+            initial={reduceMotion ? false : { opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: reduceMotion ? 0 : 0.55, ease: heroEase, delay: reduceMotion ? 0 : 0.08 }}
           >
             <Image
               src="/brand/myfeet-logo-color.svg"
@@ -57,11 +47,9 @@ export function HeroMotion() {
           </motion.div>
 
           <motion.h1
-            variants={{
-              hidden: itemInitial,
-              show: { opacity: 1, y: 0 },
-            }}
-            transition={{ duration: reduceMotion ? 0 : 0.78, ease }}
+            initial={fadeUpInitial}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: reduceMotion ? 0 : 0.8, ease: heroEase, delay: reduceMotion ? 0 : 0.2 }}
             className="font-heading text-[clamp(3.45rem,9vw,7.4rem)] font-bold leading-[1.02] tracking-[-0.04em] text-black"
           >
             Foot Pain holding
@@ -70,22 +58,18 @@ export function HeroMotion() {
           </motion.h1>
 
           <motion.p
-            variants={{
-              hidden: itemInitial,
-              show: { opacity: 1, y: 0 },
-            }}
-            transition={{ duration: reduceMotion ? 0 : 0.78, ease }}
+            initial={fadeUpInitial}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: reduceMotion ? 0 : 0.8, ease: heroEase, delay: reduceMotion ? 0 : 0.45 }}
             className="mt-10 max-w-5xl font-heading text-[clamp(2.55rem,6.7vw,5.8rem)] font-normal leading-[1.08] tracking-[-0.045em] text-black"
           >
             Helping you move comfortably, stay active and enjoy life with healthy feet.
           </motion.p>
 
           <motion.div
-            variants={{
-              hidden: itemInitial,
-              show: { opacity: 1, y: 0 },
-            }}
-            transition={{ duration: reduceMotion ? 0 : 0.72, ease }}
+            initial={fadeUpInitial}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: reduceMotion ? 0 : 0.6, ease: heroEase, delay: reduceMotion ? 0 : 0.7 }}
             className="mt-14 flex w-full max-w-2xl flex-col gap-3 sm:flex-row lg:max-w-xl"
           >
             <a
@@ -105,19 +89,19 @@ export function HeroMotion() {
               Call clinic
             </a>
           </motion.div>
-        </motion.div>
+        </div>
 
         <motion.div
-          initial={cardInitial}
-          animate={{ opacity: 1, y: 0, scale: 1, clipPath: "inset(0% 0% 0% 0% round 0.5rem)" }}
-          transition={{ duration: reduceMotion ? 0 : 0.95, ease, delay: reduceMotion ? 0 : 0.52 }}
+          initial={visualInitial}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: reduceMotion ? 0 : 1, ease: heroEase, delay: reduceMotion ? 0 : 0.3 }}
           className="relative mx-auto w-full max-w-[34rem] overflow-hidden rounded-lg border border-white/70 bg-white/70 p-3 shadow-[0_30px_90px_rgba(77,85,91,0.18)] backdrop-blur lg:mx-0 lg:justify-self-end"
         >
           <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-[#d7efed]">
             <motion.div
               initial={imageInitial}
               animate={{ scale: 1 }}
-              transition={{ duration: reduceMotion ? 0 : 1.45, ease, delay: reduceMotion ? 0 : 0.58 }}
+              transition={{ duration: reduceMotion ? 0 : 1.15, ease: heroEase, delay: reduceMotion ? 0 : 0.3 }}
               className="absolute inset-0"
             >
               <Image
@@ -141,6 +125,6 @@ export function HeroMotion() {
           </div>
         </motion.div>
       </div>
-    </section>
+    </motion.section>
   );
 }
