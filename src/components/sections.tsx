@@ -25,6 +25,7 @@ import {
 } from "@/lib/content";
 import { cn } from "@/lib/utils";
 import { Reveal } from "@/components/reveal";
+import { HeroMotion } from "@/components/hero-motion";
 import type { LucideIcon } from "lucide-react";
 
 export function Eyebrow({ children }: { children: React.ReactNode }) {
@@ -124,43 +125,7 @@ export function BookingButton({
 }
 
 export function Hero() {
-  return (
-    <section className="relative flex min-h-[calc(100svh-5rem)] items-center overflow-hidden border-b border-border bg-[#c9eeec] px-5 py-16 sm:px-8 lg:py-24">
-      <div className="myfeet-motion-graphic" aria-hidden="true">
-        <span className="myfeet-motion-graphic__wash" />
-        <span className="myfeet-motion-graphic__streaks" />
-        <span className="myfeet-motion-graphic__veil" />
-      </div>
-      <div className="relative z-10 mx-auto flex w-full max-w-5xl flex-col items-center text-center">
-        <Reveal className="flex flex-col items-center">
-          <Image
-            src="/brand/myfeet-logo-color.svg"
-            alt="My Feet Podiatry"
-            width={195}
-            height={60}
-            priority
-            className="mb-16 h-20 w-auto rounded-sm bg-white/88 px-4 py-3 shadow-[0_18px_50px_rgba(77,85,91,0.08)] sm:mb-20"
-          />
-          <h1 className="font-heading text-[clamp(3.75rem,10vw,7.6rem)] font-bold leading-[1.02] tracking-[-0.04em] text-black">
-            Foot Pain holding
-            <br />
-            you Back?
-          </h1>
-          <p className="mt-12 max-w-5xl font-heading text-[clamp(3rem,7.4vw,6.25rem)] font-normal leading-[1.08] tracking-[-0.055em] text-black">
-            Helping you move comfortably, stay active and enjoy life with healthy
-            feet.
-          </p>
-          <div className="mt-20 w-full max-w-4xl">
-            <BookingButton
-              className="h-16 w-full rounded-[1.6rem] border-2 border-black bg-transparent text-xl font-medium text-black shadow-none hover:bg-black hover:text-white sm:text-2xl"
-            >
-              Book an appointment
-            </BookingButton>
-          </div>
-        </Reveal>
-      </div>
-    </section>
-  );
+  return <HeroMotion />;
 }
 
 export function TrustStrip() {
