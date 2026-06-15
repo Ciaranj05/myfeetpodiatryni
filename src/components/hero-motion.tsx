@@ -29,11 +29,14 @@ export function HeroMotion() {
         aria-hidden="true"
       >
         <span className="myfeet-motion-graphic__wash" />
+        <span className="myfeet-motion-graphic__ambient" />
         <span className="myfeet-motion-graphic__streaks" />
-        <span className="myfeet-motion-graphic__sphere myfeet-motion-graphic__sphere--one" />
-        <span className="myfeet-motion-graphic__sphere myfeet-motion-graphic__sphere--two" />
-        <span className="myfeet-motion-graphic__sphere myfeet-motion-graphic__sphere--three" />
-        <span className="myfeet-motion-graphic__sphere myfeet-motion-graphic__sphere--four" />
+        {Array.from({ length: 12 }).map((_, index) => (
+          <span
+            key={index}
+            className={`myfeet-motion-graphic__particle myfeet-motion-graphic__particle--${index + 1}`}
+          />
+        ))}
         <span className="myfeet-motion-graphic__veil" />
       </motion.div>
 
