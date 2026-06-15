@@ -5,26 +5,26 @@ import { motion, useReducedMotion } from "framer-motion";
 
 import { clinic } from "@/lib/content";
 
-const heroEase = [0.16, 1, 0.3, 1] as const;
+const heroEase = [0.25, 0.1, 0.25, 1] as const;
 
 export function HeroMotion() {
   const reduceMotion = useReducedMotion();
 
   const heroInitial = reduceMotion ? false : { opacity: 0 };
-  const fadeUpInitial = reduceMotion ? false : { opacity: 0, y: 24 };
-  const visualInitial = reduceMotion ? false : { opacity: 0, scale: 1.04 };
+  const fadeUpInitial = reduceMotion ? false : { opacity: 0, y: 14 };
+  const visualInitial = reduceMotion ? false : { opacity: 0, scale: 1.02 };
 
   return (
     <motion.section
       initial={heroInitial}
       animate={{ opacity: 1 }}
-      transition={{ duration: reduceMotion ? 0 : 0.6, ease: "easeOut" }}
+      transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.08 }}
       className="relative flex min-h-[calc(100svh-5rem)] items-center overflow-hidden border-b border-border bg-[#c9eeec] px-5 py-14 sm:px-8 lg:py-16"
     >
       <motion.div
         initial={visualInitial}
         animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: reduceMotion ? 0 : 1, ease: heroEase, delay: reduceMotion ? 0 : 0.3 }}
+        transition={{ duration: reduceMotion ? 0 : 1, ease: heroEase, delay: reduceMotion ? 0 : 0.18 }}
         className="myfeet-motion-graphic"
         aria-hidden="true"
       >
@@ -42,7 +42,7 @@ export function HeroMotion() {
           <motion.div
             initial={reduceMotion ? false : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: reduceMotion ? 0 : 0.55, ease: heroEase, delay: reduceMotion ? 0 : 0.08 }}
+            transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.42 }}
           >
             <Image
               src="/brand/myfeet-logo-color.svg"
@@ -57,7 +57,7 @@ export function HeroMotion() {
           <motion.h1
             initial={fadeUpInitial}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: reduceMotion ? 0 : 0.8, ease: heroEase, delay: reduceMotion ? 0 : 0.2 }}
+            transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.6 }}
             className="font-heading text-[clamp(3.05rem,5.2vw,5.1rem)] font-bold leading-[1.05] text-black"
           >
             Foot Pain holding you Back?
@@ -66,7 +66,7 @@ export function HeroMotion() {
           <motion.p
             initial={fadeUpInitial}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: reduceMotion ? 0 : 0.8, ease: heroEase, delay: reduceMotion ? 0 : 0.45 }}
+            transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.72 }}
             className="mt-10 max-w-[108rem] font-heading text-[clamp(3.2rem,5.15vw,5.45rem)] font-normal leading-[1.12] text-black"
           >
             Helping you move comfortably, stay active and enjoy life with healthy feet.
@@ -75,7 +75,7 @@ export function HeroMotion() {
           <motion.div
             initial={fadeUpInitial}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: reduceMotion ? 0 : 0.6, ease: heroEase, delay: reduceMotion ? 0 : 0.7 }}
+            transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.88 }}
             className="mt-20 w-full max-w-[49rem]"
           >
             <a

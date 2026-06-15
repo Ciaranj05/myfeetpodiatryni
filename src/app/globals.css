@@ -179,7 +179,7 @@ body {
   filter: blur(2px);
   opacity: 0.92;
   transform: translate3d(-2%, -1%, 0) scale(1.05);
-  animation: myfeet-wash-drift 22s ease-in-out infinite alternate;
+  animation: myfeet-wash-drift 16s ease-in-out infinite alternate;
 }
 
 .myfeet-motion-graphic__streaks {
@@ -196,7 +196,7 @@ body {
   mix-blend-mode: screen;
   opacity: 0.62;
   transform: translate3d(4%, -4%, 0) rotate(0.001deg);
-  animation: myfeet-streak-drift 18s ease-in-out infinite alternate;
+  animation: myfeet-streak-drift 16s ease-in-out infinite alternate;
 }
 
 .myfeet-motion-graphic__sphere {
@@ -217,7 +217,7 @@ body {
 .myfeet-motion-graphic__sphere--one {
   left: 4%;
   bottom: 11%;
-  animation: myfeet-sphere-one 13s ease-in-out infinite alternate;
+  animation: myfeet-sphere-one 16s ease-in-out infinite alternate;
 }
 
 .myfeet-motion-graphic__sphere--two {
@@ -225,7 +225,7 @@ body {
   bottom: 7%;
   width: clamp(15rem, 24vw, 29rem);
   opacity: 0.62;
-  animation: myfeet-sphere-two 16s ease-in-out infinite alternate;
+  animation: myfeet-sphere-two 16s ease-in-out infinite alternate-reverse;
 }
 
 .myfeet-motion-graphic__sphere--three {
@@ -233,7 +233,7 @@ body {
   top: 19%;
   width: clamp(9rem, 13vw, 16rem);
   opacity: 0.38;
-  animation: myfeet-sphere-three 12s ease-in-out infinite alternate;
+  animation: myfeet-sphere-three 16s ease-in-out infinite alternate;
 }
 
 .myfeet-motion-graphic__sphere--four {
@@ -241,7 +241,7 @@ body {
   top: 15%;
   width: clamp(8rem, 11vw, 13rem);
   opacity: 0.28;
-  animation: myfeet-sphere-four 15s ease-in-out infinite alternate;
+  animation: myfeet-sphere-four 16s ease-in-out infinite alternate-reverse;
 }
 
 .myfeet-motion-graphic__veil {
