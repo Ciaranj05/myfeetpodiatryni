@@ -161,6 +161,7 @@ body {
 
 .myfeet-motion-graphic__wash,
 .myfeet-motion-graphic__streaks,
+.myfeet-motion-graphic__sphere,
 .myfeet-motion-graphic__veil {
   position: absolute;
   inset: -18%;
@@ -196,6 +197,41 @@ body {
   animation: myfeet-streak-drift 18s ease-in-out infinite alternate;
 }
 
+.myfeet-motion-graphic__sphere {
+  inset: auto;
+  width: clamp(9rem, 16vw, 18rem);
+  aspect-ratio: 1;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 44% 38%, rgba(255, 255, 246, 0.92), rgba(255, 255, 246, 0.42) 42%, rgba(255, 255, 246, 0) 72%);
+  filter: blur(12px);
+  mix-blend-mode: screen;
+  opacity: 0.52;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.myfeet-motion-graphic__sphere--one {
+  left: 8%;
+  bottom: 16%;
+  animation: myfeet-sphere-one 24s ease-in-out infinite alternate;
+}
+
+.myfeet-motion-graphic__sphere--two {
+  right: 13%;
+  bottom: 12%;
+  width: clamp(11rem, 20vw, 23rem);
+  opacity: 0.44;
+  animation: myfeet-sphere-two 28s ease-in-out infinite alternate;
+}
+
+.myfeet-motion-graphic__sphere--three {
+  right: 5%;
+  top: 20%;
+  width: clamp(7rem, 12vw, 14rem);
+  opacity: 0.34;
+  animation: myfeet-sphere-three 22s ease-in-out infinite alternate;
+}
+
 .myfeet-motion-graphic__veil {
   inset: 0;
   background:
@@ -221,9 +257,37 @@ body {
   }
 }
 
+@keyframes myfeet-sphere-one {
+  from {
+    transform: translate3d(-14%, 10%, 0) scale(0.88);
+  }
+  to {
+    transform: translate3d(18%, -9%, 0) scale(1.08);
+  }
+}
+
+@keyframes myfeet-sphere-two {
+  from {
+    transform: translate3d(12%, 8%, 0) scale(1);
+  }
+  to {
+    transform: translate3d(-18%, -12%, 0) scale(1.14);
+  }
+}
+
+@keyframes myfeet-sphere-three {
+  from {
+    transform: translate3d(8%, -10%, 0) scale(0.92);
+  }
+  to {
+    transform: translate3d(-10%, 12%, 0) scale(1.05);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .myfeet-motion-graphic__wash,
-  .myfeet-motion-graphic__streaks {
+  .myfeet-motion-graphic__streaks,
+  .myfeet-motion-graphic__sphere {
     animation: none;
     transform: none;
   }
