@@ -48,7 +48,7 @@ export function SiteHeader() {
               src="/brand/myfeet-logo-color.svg"
               alt="My Feet Podiatry"
               className="h-auto w-[10.75rem] sm:w-[12rem]"
-              width={220}
+              width={260}
               height={60}
               priority
             />
@@ -137,8 +137,8 @@ export function SiteFooter() {
           <Image
             src="/brand/myfeet-logo-white.svg"
             alt="My Feet Podiatry"
-            className="h-16 w-auto"
-            width={195}
+            className="h-16 w-auto max-w-full"
+            width={260}
             height={60}
           />
           <p className="mt-4 max-w-md text-sm leading-7 text-white/72">
