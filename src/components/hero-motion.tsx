@@ -43,14 +43,15 @@ export function HeroMotion() {
             initial={reduceMotion ? false : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.42 }}
+            className="mb-28 rounded-[1.15rem] border border-white/72 bg-white/58 px-8 py-5 shadow-[0_24px_70px_rgba(77,85,91,0.12)] backdrop-blur-md sm:mb-32 lg:mb-36"
           >
             <Image
               src="/brand/myfeet-logo-color.svg"
               alt="My Feet Podiatry"
-              width={195}
+              width={260}
               height={60}
               priority
-              className="mb-28 h-[5.25rem] w-auto rounded-sm bg-white/92 px-4 py-3 shadow-[0_18px_50px_rgba(77,85,91,0.08)] sm:mb-32 lg:mb-36"
+              className="h-auto w-[16.25rem]"
             />
           </motion.div>
 

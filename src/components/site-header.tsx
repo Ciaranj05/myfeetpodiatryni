@@ -21,7 +21,7 @@ function BookingLink({
       target="_blank"
       rel="noreferrer"
       className={cn(
-        "inline-flex h-10 items-center justify-center rounded-lg bg-primary px-4 text-sm font-semibold text-primary-foreground shadow-sm transition hover:bg-[#579f99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+        "inline-flex h-12 items-center justify-center rounded-xl bg-primary px-5 text-sm font-semibold text-primary-foreground shadow-[0_14px_34px_rgba(109,184,178,0.24)] transition hover:bg-[#579f99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
         className,
       )}
     >
@@ -41,14 +41,14 @@ export function SiteHeader() {
       >
         Skip to content
       </a>
-      <header className="sticky top-0 z-50 border-b border-border/80 bg-[#f5fbfb]/92 backdrop-blur-xl">
+      <header className="sticky top-0 z-50 border-b border-[#d7efed]/80 bg-[#f5fbfb]/88 shadow-[0_1px_0_rgba(109,184,178,0.06)] backdrop-blur-xl">
         <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8">
           <Link href="/" className="group flex items-center">
             <Image
               src="/brand/myfeet-logo-color.svg"
               alt="My Feet Podiatry"
-              className="h-12 w-auto sm:h-14"
-              width={195}
+              className="h-auto w-[10.75rem] sm:w-[12rem]"
+              width={220}
               height={60}
               priority
             />
@@ -69,7 +69,7 @@ export function SiteHeader() {
           <div className="hidden items-center gap-3 lg:flex">
             <a
               href={`tel:${clinic.phone}`}
-              className="inline-flex h-10 items-center gap-2 rounded-lg border border-border bg-white px-4 text-sm font-semibold text-foreground transition hover:border-primary/40 hover:text-primary"
+              className="inline-flex h-12 items-center gap-3 rounded-xl border border-[#cfe9e7] bg-white/72 px-5 text-sm font-semibold text-foreground shadow-[0_12px_32px_rgba(77,85,91,0.06)] backdrop-blur transition hover:border-primary/45 hover:text-primary"
             >
               <Phone className="size-4" />
               {clinic.phone}
