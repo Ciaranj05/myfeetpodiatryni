@@ -202,15 +202,18 @@ body {
     repeating-linear-gradient(
       112deg,
       transparent 0,
-      transparent 34px,
-      rgba(255, 255, 255, 0.34) 36px,
-      transparent 40px
+      transparent 54px,
+      rgba(255, 255, 255, 0.42) 58px,
+      rgba(255, 255, 255, 0.18) 64px,
+      transparent 78px
     ),
-    linear-gradient(112deg, transparent 8%, rgba(255, 255, 255, 0.34) 46%, transparent 62%);
+    linear-gradient(112deg, transparent 2%, rgba(255, 255, 255, 0.56) 32%, transparent 54%),
+    linear-gradient(292deg, transparent 24%, rgba(255, 247, 220, 0.36) 55%, transparent 72%);
+  filter: blur(5px);
   mix-blend-mode: screen;
-  opacity: 0.58;
+  opacity: 0.82;
   transform: translate3d(4%, -4%, 0) rotate(0.001deg);
-  animation: myfeet-streak-drift 18s ease-in-out infinite alternate;
+  animation: myfeet-streak-drift 7.5s ease-in-out infinite alternate;
 }
 
 .myfeet-motion-graphic__spotlight {
@@ -220,10 +223,10 @@ body {
   height: clamp(16rem, 38vw, 46rem);
   border-radius: 50%;
   background:
-    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 247, 0.78) 0%, rgba(255, 255, 247, 0.32) 24%, rgba(214, 247, 244, 0.18) 44%, transparent 70%);
-  filter: blur(110px);
-  mix-blend-mode: screen;
-  opacity: 0.48;
+    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 247, 0.92) 0%, rgba(255, 255, 247, 0.52) 23%, rgba(214, 247, 244, 0.28) 46%, transparent 72%);
+  filter: blur(72px);
+  mix-blend-mode: normal;
+  opacity: 0.74;
   transform: translate3d(0, 0, 0) scale(1);
   will-change: transform, opacity;
 }
@@ -233,9 +236,9 @@ body {
   inset: 18% 9%;
   border-radius: 999px;
   background:
-    radial-gradient(ellipse at 50% 50%, rgba(255, 254, 238, 0.5) 0%, rgba(255, 254, 238, 0.18) 34%, transparent 72%);
+    radial-gradient(ellipse at 50% 50%, rgba(255, 254, 238, 0.68) 0%, rgba(255, 254, 238, 0.26) 34%, transparent 72%);
   content: "";
-  filter: blur(54px);
+  filter: blur(38px);
 }
 
 .myfeet-motion-graphic__spotlight::after {
@@ -243,9 +246,9 @@ body {
   inset: 26% -12%;
   border-radius: 999px;
   background:
-    linear-gradient(90deg, transparent 0%, rgba(255, 255, 246, 0.42) 36%, rgba(255, 255, 246, 0.18) 58%, transparent 100%);
+    linear-gradient(90deg, transparent 0%, rgba(255, 255, 246, 0.62) 36%, rgba(255, 255, 246, 0.28) 58%, transparent 100%);
   content: "";
-  filter: blur(38px);
+  filter: blur(26px);
   transform: rotate(-14deg);
 }
 
@@ -253,7 +256,7 @@ body {
   left: -14%;
   top: 6%;
   background:
-    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 248, 0.82) 0%, rgba(255, 255, 248, 0.34) 23%, rgba(205, 245, 243, 0.2) 48%, transparent 72%);
+    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 248, 0.96) 0%, rgba(255, 255, 248, 0.56) 23%, rgba(205, 245, 243, 0.32) 48%, transparent 72%);
   animation: myfeet-spotlight-sweep-a 6s ease-in-out infinite alternate;
 }
 
@@ -263,9 +266,9 @@ body {
   width: clamp(26rem, 54vw, 66rem);
   height: clamp(18rem, 42vw, 52rem);
   background:
-    radial-gradient(ellipse at 50% 50%, rgba(255, 247, 222, 0.72) 0%, rgba(255, 247, 222, 0.3) 25%, rgba(255, 255, 245, 0.16) 50%, transparent 74%);
-  filter: blur(150px);
-  opacity: 0.42;
+    radial-gradient(ellipse at 50% 50%, rgba(255, 247, 222, 0.9) 0%, rgba(255, 247, 222, 0.46) 25%, rgba(255, 255, 245, 0.24) 50%, transparent 74%);
+  filter: blur(88px);
+  opacity: 0.68;
   animation: myfeet-spotlight-sweep-b 8s ease-in-out infinite alternate -2.8s;
 }
 
@@ -275,9 +278,9 @@ body {
   width: clamp(24rem, 50vw, 64rem);
   height: clamp(18rem, 40vw, 50rem);
   background:
-    radial-gradient(ellipse at 50% 50%, rgba(189, 238, 239, 0.62) 0%, rgba(189, 238, 239, 0.26) 28%, rgba(255, 255, 250, 0.16) 52%, transparent 76%);
-  filter: blur(130px);
-  opacity: 0.5;
+    radial-gradient(ellipse at 50% 50%, rgba(189, 238, 239, 0.82) 0%, rgba(189, 238, 239, 0.42) 28%, rgba(255, 255, 250, 0.24) 52%, transparent 76%);
+  filter: blur(82px);
+  opacity: 0.76;
   animation: myfeet-spotlight-sweep-c 10s ease-in-out infinite alternate -5s;
 }
 
@@ -287,9 +290,9 @@ body {
   width: clamp(20rem, 42vw, 54rem);
   height: clamp(18rem, 36vw, 46rem);
   background:
-    radial-gradient(ellipse at 50% 50%, rgba(255, 241, 220, 0.56) 0%, rgba(255, 241, 220, 0.24) 28%, rgba(255, 255, 244, 0.14) 50%, transparent 76%);
-  filter: blur(140px);
-  opacity: 0.42;
+    radial-gradient(ellipse at 50% 50%, rgba(255, 241, 220, 0.78) 0%, rgba(255, 241, 220, 0.38) 28%, rgba(255, 255, 244, 0.22) 50%, transparent 76%);
+  filter: blur(86px);
+  opacity: 0.68;
   animation: myfeet-spotlight-sweep-d 12s ease-in-out infinite alternate -7s;
 }
 
@@ -299,9 +302,9 @@ body {
   width: clamp(18rem, 38vw, 48rem);
   height: clamp(16rem, 34vw, 42rem);
   background:
-    radial-gradient(ellipse at 50% 50%, rgba(233, 255, 253, 0.66) 0%, rgba(233, 255, 253, 0.26) 30%, rgba(255, 255, 255, 0.14) 52%, transparent 78%);
-  filter: blur(120px);
-  opacity: 0.4;
+    radial-gradient(ellipse at 50% 50%, rgba(233, 255, 253, 0.86) 0%, rgba(233, 255, 253, 0.42) 30%, rgba(255, 255, 255, 0.24) 52%, transparent 78%);
+  filter: blur(78px);
+  opacity: 0.64;
   animation: myfeet-spotlight-sweep-e 14s ease-in-out infinite alternate -4s;
 }
 
@@ -311,9 +314,9 @@ body {
   width: clamp(20rem, 44vw, 56rem);
   height: clamp(14rem, 30vw, 40rem);
   background:
-    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 248, 0.64) 0%, rgba(255, 255, 248, 0.24) 28%, rgba(195, 239, 240, 0.18) 52%, transparent 78%);
-  filter: blur(132px);
-  opacity: 0.44;
+    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 248, 0.84) 0%, rgba(255, 255, 248, 0.4) 28%, rgba(195, 239, 240, 0.28) 52%, transparent 78%);
+  filter: blur(78px);
+  opacity: 0.72;
   animation: myfeet-spotlight-sweep-f 9s ease-in-out infinite alternate -6.2s;
 }
 
@@ -349,10 +352,10 @@ body {
 
 @keyframes myfeet-streak-drift {
   from {
-    transform: translate3d(5%, -5%, 0) scale(1.08);
+    transform: translate3d(12%, -10%, 0) scale(1.1);
   }
   to {
-    transform: translate3d(-4%, 4%, 0) scale(1.16);
+    transform: translate3d(-14%, 12%, 0) scale(1.22);
   }
 }
 
@@ -367,91 +370,91 @@ body {
 
 @keyframes myfeet-spotlight-sweep-a {
   0% {
-    opacity: 0.32;
-    transform: translate3d(-12vw, 10vh, 0) rotate(-10deg) scale(0.94);
+    opacity: 0.42;
+    transform: translate3d(-18vw, 14vh, 0) rotate(-10deg) scale(0.94);
   }
   45% {
-    opacity: 0.58;
-    transform: translate3d(18vw, -6vh, 0) rotate(7deg) scale(1.08);
+    opacity: 0.82;
+    transform: translate3d(22vw, -12vh, 0) rotate(7deg) scale(1.08);
   }
   100% {
-    opacity: 0.42;
-    transform: translate3d(34vw, 14vh, 0) rotate(15deg) scale(1.16);
+    opacity: 0.56;
+    transform: translate3d(44vw, 20vh, 0) rotate(15deg) scale(1.16);
   }
 }
 
 @keyframes myfeet-spotlight-sweep-b {
   0% {
-    opacity: 0.26;
-    transform: translate3d(12vw, -4vh, 0) rotate(8deg) scale(1.12);
+    opacity: 0.38;
+    transform: translate3d(18vw, -8vh, 0) rotate(8deg) scale(1.12);
   }
   52% {
-    opacity: 0.52;
-    transform: translate3d(-18vw, 18vh, 0) rotate(-7deg) scale(0.96);
+    opacity: 0.76;
+    transform: translate3d(-24vw, 24vh, 0) rotate(-7deg) scale(0.96);
   }
   100% {
-    opacity: 0.34;
-    transform: translate3d(-36vw, 6vh, 0) rotate(-16deg) scale(1.08);
+    opacity: 0.5;
+    transform: translate3d(-48vw, 10vh, 0) rotate(-16deg) scale(1.08);
   }
 }
 
 @keyframes myfeet-spotlight-sweep-c {
   0% {
-    opacity: 0.3;
-    transform: translate3d(-6vw, 16vh, 0) rotate(-6deg) scale(1);
+    opacity: 0.42;
+    transform: translate3d(-10vw, 22vh, 0) rotate(-6deg) scale(1);
   }
   48% {
-    opacity: 0.56;
-    transform: translate3d(16vw, -14vh, 0) rotate(8deg) scale(1.18);
+    opacity: 0.8;
+    transform: translate3d(24vw, -22vh, 0) rotate(8deg) scale(1.18);
   }
   100% {
-    opacity: 0.38;
-    transform: translate3d(30vw, -2vh, 0) rotate(14deg) scale(0.98);
+    opacity: 0.54;
+    transform: translate3d(42vw, -4vh, 0) rotate(14deg) scale(0.98);
   }
 }
 
 @keyframes myfeet-spotlight-sweep-d {
   0% {
-    opacity: 0.24;
-    transform: translate3d(10vw, 12vh, 0) rotate(12deg) scale(0.98);
+    opacity: 0.34;
+    transform: translate3d(16vw, 18vh, 0) rotate(12deg) scale(0.98);
   }
   50% {
-    opacity: 0.48;
-    transform: translate3d(-12vw, -16vh, 0) rotate(-4deg) scale(1.16);
+    opacity: 0.7;
+    transform: translate3d(-20vw, -24vh, 0) rotate(-4deg) scale(1.16);
   }
   100% {
-    opacity: 0.34;
-    transform: translate3d(-30vw, -8vh, 0) rotate(-13deg) scale(1.04);
+    opacity: 0.5;
+    transform: translate3d(-42vw, -12vh, 0) rotate(-13deg) scale(1.04);
   }
 }
 
 @keyframes myfeet-spotlight-sweep-e {
   0% {
-    opacity: 0.24;
-    transform: translate3d(-10vw, -8vh, 0) rotate(-8deg) scale(0.94);
+    opacity: 0.34;
+    transform: translate3d(-16vw, -14vh, 0) rotate(-8deg) scale(0.94);
   }
   44% {
-    opacity: 0.46;
-    transform: translate3d(8vw, 18vh, 0) rotate(5deg) scale(1.12);
+    opacity: 0.66;
+    transform: translate3d(14vw, 26vh, 0) rotate(5deg) scale(1.12);
   }
   100% {
-    opacity: 0.32;
-    transform: translate3d(24vw, 34vh, 0) rotate(12deg) scale(1.04);
+    opacity: 0.48;
+    transform: translate3d(34vw, 42vh, 0) rotate(12deg) scale(1.04);
   }
 }
 
 @keyframes myfeet-spotlight-sweep-f {
   0% {
-    opacity: 0.26;
-    transform: translate3d(-12vw, 8vh, 0) rotate(6deg) scale(1.04);
+    opacity: 0.38;
+    transform: translate3d(-18vw, 14vh, 0) rotate(6deg) scale(1.04);
   }
   50% {
-    opacity: 0.5;
-    transform: translate3d(18vw, -18vh, 0) rotate(-10deg) scale(1.18);
+    opacity: 0.76;
+    transform: translate3d(26vw, -26vh, 0) rotate(-10deg) scale(1.18);
   }
   100% {
-    opacity: 0.34;
-    transform: translate3d(38vw, -4vh, 0) rotate(-18deg) scale(1);
+    opacity: 0.52;
+    transform: translate3d(52vw, -8vh, 0) rotate(-18deg) scale(1);
   }
 }
 
