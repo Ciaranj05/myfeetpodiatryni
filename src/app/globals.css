@@ -256,21 +256,21 @@ body {
 .myfeet-motion-graphic__particle--1 {
   left: 7%;
   top: 78%;
-  animation: myfeet-particle-rise-a 11s ease-in-out infinite -6s;
+  animation: myfeet-particle-wind-a 6.8s linear infinite -4.8s;
 }
 
 .myfeet-motion-graphic__particle--2 {
   left: 15%;
   top: 52%;
   width: clamp(2.8rem, 4.8vw, 6rem);
-  animation: myfeet-particle-drift-b 14s ease-in-out infinite -2s;
+  animation: myfeet-particle-wind-b 7.6s linear infinite -2.1s;
 }
 
 .myfeet-motion-graphic__particle--3 {
   left: 22%;
   top: 70%;
   opacity: 0.6;
-  animation: myfeet-particle-rise-c 12.5s ease-in-out infinite -9s;
+  animation: myfeet-particle-wind-c 6.2s linear infinite -5.6s;
 }
 
 .myfeet-motion-graphic__particle--4 {
@@ -278,28 +278,28 @@ body {
   top: 30%;
   width: clamp(2.6rem, 4.2vw, 5.3rem);
   opacity: 0.58;
-  animation: myfeet-particle-drift-a 15s ease-in-out infinite -5s;
+  animation: myfeet-particle-wind-a 8.4s linear infinite -3.3s;
 }
 
 .myfeet-motion-graphic__particle--5 {
   left: 42%;
   top: 62%;
   opacity: 0.54;
-  animation: myfeet-particle-drift-b 13s ease-in-out infinite -10s;
+  animation: myfeet-particle-wind-b 7.1s linear infinite -6.1s;
 }
 
 .myfeet-motion-graphic__particle--6 {
   left: 52%;
   top: 23%;
   width: clamp(3rem, 5vw, 6.4rem);
-  animation: myfeet-particle-rise-b 16s ease-in-out infinite -4s;
+  animation: myfeet-particle-wind-c 8.8s linear infinite -1.4s;
 }
 
 .myfeet-motion-graphic__particle--7 {
   left: 62%;
   top: 74%;
   opacity: 0.68;
-  animation: myfeet-particle-rise-a 10.5s ease-in-out infinite -7s;
+  animation: myfeet-particle-wind-a 6.5s linear infinite -2.8s;
 }
 
 .myfeet-motion-graphic__particle--8 {
@@ -307,14 +307,14 @@ body {
   top: 43%;
   width: clamp(2.7rem, 4.4vw, 5.6rem);
   opacity: 0.58;
-  animation: myfeet-particle-drift-c 14.5s ease-in-out infinite -11s;
+  animation: myfeet-particle-wind-b 7.9s linear infinite -5.4s;
 }
 
 .myfeet-motion-graphic__particle--9 {
   right: 12%;
   top: 70%;
   opacity: 0.62;
-  animation: myfeet-particle-rise-c 12s ease-in-out infinite -3s;
+  animation: myfeet-particle-wind-c 6.9s linear infinite -4.2s;
 }
 
 .myfeet-motion-graphic__particle--10 {
@@ -322,14 +322,14 @@ body {
   top: 32%;
   width: clamp(2.5rem, 4vw, 5.1rem);
   opacity: 0.52;
-  animation: myfeet-particle-drift-a 17s ease-in-out infinite -8s;
+  animation: myfeet-particle-wind-a 8.2s linear infinite -7.2s;
 }
 
 .myfeet-motion-graphic__particle--11 {
   right: 22%;
   top: 17%;
   opacity: 0.46;
-  animation: myfeet-particle-rise-b 15.5s ease-in-out infinite -12s;
+  animation: myfeet-particle-wind-b 9s linear infinite -2.6s;
 }
 
 .myfeet-motion-graphic__particle--12 {
@@ -337,7 +337,7 @@ body {
   top: 24%;
   width: clamp(2.4rem, 3.8vw, 4.9rem);
   opacity: 0.5;
-  animation: myfeet-particle-drift-c 18s ease-in-out infinite -14s;
+  animation: myfeet-particle-wind-c 7.4s linear infinite -6.8s;
 }
 
 .myfeet-motion-graphic__veil {
@@ -376,99 +376,54 @@ body {
   }
 }
 
-@keyframes myfeet-particle-rise-a {
+@keyframes myfeet-particle-wind-a {
   0% {
     opacity: 0;
-    transform: translate3d(-12px, 28px, 0) rotate(108deg) scale(0.72);
+    transform: translate3d(-110px, 58px, 0) rotate(116deg) scale(0.72);
   }
-  16% {
+  12% {
     opacity: 0.78;
   }
-  72% {
+  74% {
     opacity: 0.66;
   }
   100% {
     opacity: 0;
-    transform: translate3d(86px, -118px, 0) rotate(124deg) scale(1);
+    transform: translate3d(250px, -152px, 0) rotate(122deg) scale(1.04);
   }
 }
 
-@keyframes myfeet-particle-rise-b {
+@keyframes myfeet-particle-wind-b {
   0% {
     opacity: 0;
-    transform: translate3d(18px, 26px, 0) rotate(118deg) scale(0.68);
+    transform: translate3d(-88px, 34px, 0) rotate(112deg) scale(0.68);
   }
-  18% {
+  10% {
     opacity: 0.68;
   }
-  76% {
+  78% {
     opacity: 0.56;
   }
   100% {
     opacity: 0;
-    transform: translate3d(-76px, -132px, 0) rotate(104deg) scale(1.06);
+    transform: translate3d(285px, -94px, 0) rotate(126deg) scale(1.08);
   }
 }
 
-@keyframes myfeet-particle-rise-c {
+@keyframes myfeet-particle-wind-c {
   0% {
     opacity: 0;
-    transform: translate3d(-20px, 34px, 0) rotate(102deg) scale(0.7);
+    transform: translate3d(-132px, 12px, 0) rotate(108deg) scale(0.7);
   }
   14% {
     opacity: 0.72;
   }
-  68% {
+  72% {
     opacity: 0.6;
   }
   100% {
     opacity: 0;
-    transform: translate3d(62px, -104px, 0) rotate(132deg) scale(1.02);
-  }
-}
-
-@keyframes myfeet-particle-drift-a {
-  0% {
-    opacity: 0;
-    transform: translate3d(-54px, 18px, 0) rotate(112deg) scale(0.72);
-  }
-  20%,
-  78% {
-    opacity: 0.68;
-  }
-  100% {
-    opacity: 0;
-    transform: translate3d(128px, -54px, 0) rotate(126deg) scale(1);
-  }
-}
-
-@keyframes myfeet-particle-drift-b {
-  0% {
-    opacity: 0;
-    transform: translate3d(58px, 22px, 0) rotate(116deg) scale(0.68);
-  }
-  18%,
-  74% {
-    opacity: 0.62;
-  }
-  100% {
-    opacity: 0;
-    transform: translate3d(-128px, -42px, 0) rotate(98deg) scale(1.02);
-  }
-}
-
-@keyframes myfeet-particle-drift-c {
-  0% {
-    opacity: 0;
-    transform: translate3d(-28px, -10px, 0) rotate(106deg) scale(0.66);
-  }
-  22%,
-  76% {
-    opacity: 0.58;
-  }
-  100% {
-    opacity: 0;
-    transform: translate3d(112px, 46px, 0) rotate(130deg) scale(0.98);
+    transform: translate3d(220px, -38px, 0) rotate(118deg) scale(1);
   }
 }
 
