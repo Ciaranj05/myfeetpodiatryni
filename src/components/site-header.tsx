@@ -42,13 +42,13 @@ export function SiteHeader() {
         Skip to content
       </a>
       <header className="sticky top-0 z-50 border-b border-[#d7efed]/80 bg-[#f5fbfb]/88 shadow-[0_1px_0_rgba(109,184,178,0.06)] backdrop-blur-xl">
-        <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8">
-          <Link href="/" className="group flex items-center">
+        <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
+          <Link href="/" className="group flex min-w-0 items-center">
             <Image
               src="/brand/myfeet-logo-color.svg"
               alt="My Feet Podiatry"
-              className="h-auto w-[10.75rem] sm:w-[12rem]"
-              width={260}
+              className="h-auto w-[13rem] max-w-[calc(100vw-7.5rem)] sm:w-[14rem]"
+              width={310}
               height={60}
               priority
             />
@@ -138,7 +138,7 @@ export function SiteFooter() {
             src="/brand/myfeet-logo-white.svg"
             alt="My Feet Podiatry"
             className="h-16 w-auto max-w-full"
-            width={260}
+            width={310}
             height={60}
           />
           <p className="mt-4 max-w-md text-sm leading-7 text-white/72">
@@ -183,7 +183,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-white/10 px-5 py-5 text-center text-xs text-white/50">
-        © 2026 My Feet Podiatry. Premium clinic website rebuild concept.
+        © 2026 My Feet Podiatry. Foot health and podiatry clinic in Ballymena.
       </div>
     </footer>
   );

@@ -17,7 +17,7 @@ import { clinic, treatmentGroups } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Treatments | Foot Pain, Ingrown Toenails & Orthotics Ballymena",
   description:
-    "Podiatry treatments in Ballymena including routine care, corn and callus removal, ingrown toenails, heel pain, plantar fasciitis, orthotics and diabetic foot care.",
+    "Podiatry treatments in Ballymena including routine care, corn and callus removal, ingrown toenails, heel pain, plantar fasciitis and orthotics.",
 };
 
 export default function TreatmentsPage() {

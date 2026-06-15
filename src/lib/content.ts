@@ -55,7 +55,7 @@ export const trustItems = [
 export const outcomes = [
   {
     title: "Move comfortably again",
-    text: "Clear assessment, skilled treatment and practical advice for feet that have started to hold you back.",
+    text: "Skilled treatment and practical advice for feet that have started to hold you back.",
     icon: Footprints,
   },
   {
@@ -78,7 +78,7 @@ export const treatmentGroups = [
     helpsWith: ["Thick nails", "Corns and callus", "Hard skin", "Cracked heels"],
     whoFor: "Anyone who wants comfortable, well-maintained feet or needs help with routine foot care.",
     howItWorks:
-      "Your podiatrist assesses your skin and nails, treats areas of concern and gives clear advice for ongoing comfort.",
+      "Your podiatrist checks your skin and nails, treats areas of concern and gives clear advice for ongoing comfort.",
     outcome: "Feet that feel lighter, smoother and easier to live with day to day.",
     icon: Stethoscope,
   },
@@ -97,18 +97,18 @@ export const treatmentGroups = [
   {
     title: "Heel Pain & Plantar Fasciitis",
     slug: "heel-pain-plantar-fasciitis",
-    summary: "Assessment and treatment for heel pain, foot pain and plantar fasciitis.",
+    summary: "Treatment for heel pain, foot pain and plantar fasciitis.",
     helpsWith: ["Morning heel pain", "Arch pain", "Pain after walking", "Foot strain"],
     whoFor: "Active adults, walkers, runners and anyone whose foot pain is limiting daily movement.",
     howItWorks:
-      "Your clinician assesses the pattern of pain and movement, then recommends treatment, exercises or onward options.",
-    outcome: "A clearer diagnosis and a practical route back to more comfortable movement.",
+      "Your clinician listens to your symptoms, checks how the pain is affecting movement and recommends treatment, exercises or onward options.",
+    outcome: "Clearer advice and a practical route back to more comfortable movement.",
     icon: HeartPulse,
   },
   {
     title: "Biomechanics & Orthotics",
     slug: "biomechanics-orthotics",
-    summary: "Gait analysis, movement assessment and orthotic support.",
+    summary: "Gait analysis, movement review and orthotic support.",
     helpsWith: ["Gait concerns", "Recurring foot pain", "Lower limb strain", "Support needs"],
     whoFor: "People who need a deeper look at how their feet and lower limbs move.",
     howItWorks:
@@ -121,9 +121,9 @@ export const treatmentGroups = [
     slug: "shockwave-therapy",
     summary: "Modern treatment technology used for selected persistent pain presentations.",
     helpsWith: ["Persistent heel pain", "Soft tissue irritation", "Stubborn symptoms"],
-    whoFor: "Patients whose symptoms may benefit from a technology-led treatment option after assessment.",
+    whoFor: "Patients whose symptoms may benefit from a technology-led treatment option.",
     howItWorks:
-      "Suitability is assessed first, then treatment is delivered in a clean, clinical setting with advice for recovery.",
+      "The team checks suitability first, then treatment is delivered in a clean, clinical setting with advice for recovery.",
     outcome: "A structured treatment pathway for selected longer-running pain concerns.",
     icon: Waves,
   },
@@ -133,22 +133,11 @@ export const treatmentGroups = [
     summary:
       "Partial nail avulsion, total nail avulsion and verruca needling in a safe clinical setting.",
     helpsWith: ["Painful ingrown toenails", "Problematic nails", "Stubborn verrucae"],
-    whoFor: "Patients who need more definitive treatment after assessment and discussion of options.",
+    whoFor: "Patients who need more targeted treatment after discussion of options.",
     howItWorks:
       "The team explains suitability, procedure steps and aftercare before any minor surgical treatment is planned.",
     outcome: "Professional care for problems that need a more targeted clinical approach.",
     icon: UserRoundCheck,
-  },
-  {
-    title: "Diabetic Foot Assessments",
-    slug: "diabetic-foot-assessments",
-    summary: "Foot checks and preventative care for people living with diabetes.",
-    helpsWith: ["Foot health monitoring", "Skin and nail care", "Risk awareness"],
-    whoFor: "People with diabetes who need regular, professional foot health support.",
-    howItWorks:
-      "The appointment focuses on foot health review, routine care where needed and advice tailored to your risk profile.",
-    outcome: "Confidence that your feet are being monitored by an experienced team.",
-    icon: ShieldCheck,
   },
   {
     title: "Medical Pedicure / Medi Pedi",
@@ -166,18 +155,18 @@ export const treatmentGroups = [
 export const careJourney = [
   {
     step: "01",
-    title: "Book clearly",
-    text: "Choose online booking for the fastest route, or call the clinic if you would rather speak to the team first.",
+    title: "Book your appointment",
+    text: "Use online booking for the quickest route, or call the Ballymena clinic if you would rather speak to the team first.",
   },
   {
     step: "02",
-    title: "Be assessed",
-    text: "Your clinician listens, examines and explains what is happening in plain language before treatment begins.",
+    title: "Talk through your concern",
+    text: "Your clinician listens, checks your feet or lower limb concern and explains the treatment options in plain language.",
   },
   {
     step: "03",
-    title: "Leave with a plan",
-    text: "You receive treatment where appropriate, plus practical advice for comfort, mobility and ongoing foot health.",
+    title: "Leave with clear advice",
+    text: "You receive treatment where appropriate, plus practical guidance for comfort, mobility and ongoing foot health.",
   },
 ];
 
@@ -190,7 +179,7 @@ export const team = [
   {
     name: "Molly",
     role: "HCPC-registered podiatrist",
-    text: "Molly provides assessment, diagnosis and treatment for a wide range of foot and lower limb conditions, supporting comfort, mobility and wellbeing.",
+    text: "Molly provides diagnosis, treatment and advice for a wide range of foot and lower limb conditions, supporting comfort, mobility and wellbeing.",
   },
   {
     name: "Victoria",
@@ -230,9 +219,9 @@ export const reviews = [
 
 export const faqs = [
   {
-    question: "Do I need a referral to book?",
+    question: "How do I book an appointment?",
     answer:
-      "No referral is mentioned on the source website. Patients can book online directly through the clinic booking link.",
+      "Use the online booking link to choose an appointment through Cliniko, or call the Ballymena clinic if you would like to speak to the team first.",
   },
   {
     question: "Do you treat ingrown toenails?",
@@ -262,10 +251,8 @@ export const imageLibrary = {
     "https://images.squarespace-cdn.com/content/v1/6a2ab2274b5616653454657f/1781291516259-F3D9CVOI8NPT7JV1OHQB/GettyImages-1781672157.jpg",
 };
 
-// TODO: Confirm clinic opening hours, parking notes and accessibility details with the clinic.
-// They were not published in the extracted source content.
-export const unconfirmedOperationalNotes = {
-  hours: "Opening hours to be confirmed",
+export const operationalNotes = {
+  hours: "Please call the clinic for current opening hours",
   parking:
-    "A patient review mentions handy parking, but formal parking/accessibility details need confirmation.",
+    "If you have parking or access questions before your visit, please call the clinic and the team will help.",
 };

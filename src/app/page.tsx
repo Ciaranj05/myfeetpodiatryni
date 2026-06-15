@@ -20,7 +20,7 @@ import { clinic, faqs, treatmentGroups } from "@/lib/content";
 export const metadata: Metadata = {
   title: "My Feet Podiatry | Expert Podiatrist in Ballymena",
   description:
-    "Expert podiatrist and chiropodist in Ballymena for foot pain, ingrown toenails, orthotics, diabetic foot care and routine podiatry.",
+    "Expert podiatrist and chiropodist in Ballymena for foot pain, ingrown toenails, orthotics, heel pain and routine podiatry.",
 };
 
 export default function Home() {

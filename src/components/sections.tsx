@@ -21,7 +21,7 @@ import {
   team,
   treatmentGroups,
   trustItems,
-  unconfirmedOperationalNotes,
+  operationalNotes,
 } from "@/lib/content";
 import { cn } from "@/lib/utils";
 import { Reveal } from "@/components/reveal";
@@ -276,8 +276,8 @@ export function CareJourneySection() {
         <Reveal>
           <SectionIntro
             eyebrow="Your visit"
-            title="A calm route from first booking to clear next steps."
-            text="Premium healthcare UX is not only visual. It means reducing uncertainty, making choices obvious and helping every patient feel oriented."
+            title="A calm route from booking to treatment."
+            text="From online booking to treatment and aftercare advice, the team keeps your visit clear, reassuring and easy to follow."
           />
         </Reveal>
         <div className="grid gap-4">
@@ -368,7 +368,7 @@ export function ClinicExperience() {
           <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-[#d7efed]">
             <Image
               src={imageLibrary.treatments}
-              alt="Podiatry assessment in a calm modern clinic setting"
+              alt="Podiatry treatment in a calm modern clinic setting"
               fill
               className="object-cover"
               sizes="(min-width: 1024px) 42vw, 100vw"
@@ -387,7 +387,7 @@ export function ReviewCarousel() {
           <SectionIntro
             eyebrow="Patient reviews"
             title="Trusted by patients who value professional, human care."
-            text="Short excerpts from real patient reviews published on the source website."
+            text="Patients regularly mention friendly care, clear advice and relief from painful foot problems."
             align="center"
           />
         </Reveal>
@@ -474,7 +474,7 @@ export function TeamGrid() {
           <SectionIntro
             eyebrow="Team"
             title="A small, experienced team with a personal approach."
-            text="The source website describes a team of five, including three HCPC-registered podiatrists."
+            text="Maria, Molly, Victoria, Christie and Riona welcome patients from Ballymena and the surrounding area."
           />
         </Reveal>
         <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -610,14 +610,14 @@ export function MapSection() {
           />
           <div className="mt-8 space-y-4">
             <ContactLine icon={MapPin} text={`${clinic.address.street}, ${clinic.address.locality}, ${clinic.address.region}, ${clinic.address.postalCode}`} />
-            <ContactLine icon={Clock} text={unconfirmedOperationalNotes.hours} />
+            <ContactLine icon={Clock} text={operationalNotes.hours} />
           </div>
         </Reveal>
         <Reveal delay={0.08}>
           <div className="relative min-h-[420px] overflow-hidden rounded-lg border border-border bg-[#d7efed] subtle-texture">
             <div className="absolute inset-6 rounded-lg border border-white/60 bg-white/72 p-8 shadow-[0_24px_70px_rgba(38,38,38,0.08)] backdrop-blur">
               <p className="text-xs font-semibold uppercase tracking-[0.24em] text-primary">
-                Map placeholder
+                Ballymena clinic
               </p>
               <p className="mt-4 font-heading text-4xl leading-tight">
                 My Feet Podiatry
@@ -652,7 +652,7 @@ export function ContactForm() {
             text="Send the clinic your details and the team can follow up. For the fastest route, use online booking."
           />
           <p className="mt-6 rounded-lg border border-border bg-white p-5 text-sm leading-7 text-muted-foreground">
-            Parking/accessibility note: {unconfirmedOperationalNotes.parking}
+            {operationalNotes.parking}
           </p>
         </Reveal>
         <Reveal delay={0.08}>

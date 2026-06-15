@@ -51,7 +51,7 @@ export function HeroMotion() {
             <Image
               src="/brand/myfeet-logo-color.svg"
               alt="My Feet Podiatry"
-              width={260}
+              width={310}
               height={60}
               priority
               className="h-auto w-[16.25rem]"
