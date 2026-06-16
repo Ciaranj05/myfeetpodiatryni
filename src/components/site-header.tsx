@@ -42,14 +42,14 @@ export function SiteHeader() {
         Skip to content
       </a>
       <header className="sticky top-0 z-50 border-b border-[#d7efed]/80 bg-[#f5fbfb]/88 shadow-[0_1px_0_rgba(109,184,178,0.06)] backdrop-blur-xl">
-        <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
+        <div className="mx-auto flex h-24 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
           <Link href="/" className="group flex min-w-0 items-center">
             <Image
               src="/brand/myfeet-logo-color.svg"
               alt="My Feet Podiatry"
-              className="h-12 w-auto sm:h-14"
-              width={520}
-              height={300}
+              className="h-auto w-[8.75rem] sm:w-[9.5rem] lg:w-[10.25rem]"
+              width={760}
+              height={420}
               priority
             />
           </Link>
@@ -137,9 +137,9 @@ export function SiteFooter() {
           <Image
             src="/brand/myfeet-logo-white.svg"
             alt="My Feet Podiatry"
-            className="h-24 w-auto max-w-full"
-            width={520}
-            height={300}
+            className="h-auto w-[12rem] max-w-full"
+            width={760}
+            height={420}
           />
           <p className="mt-4 max-w-md text-sm leading-7 text-white/72">
             Expert foot and lower limb care in Ballymena, helping you stay active,

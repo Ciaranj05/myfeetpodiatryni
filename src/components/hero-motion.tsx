@@ -19,7 +19,7 @@ export function HeroMotion() {
       initial={heroInitial}
       animate={{ opacity: 1 }}
       transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.08 }}
-      className="relative flex min-h-[calc(100svh-5rem)] items-center overflow-hidden border-b border-border bg-[#c9eeec] px-5 py-14 sm:px-8 lg:py-16"
+      className="relative flex min-h-[calc(100svh-6rem)] items-center overflow-hidden border-b border-border bg-[#c9eeec] px-5 py-14 sm:px-8 lg:py-16"
     >
       <motion.div
         initial={visualInitial}
@@ -51,10 +51,10 @@ export function HeroMotion() {
             <Image
               src="/brand/myfeet-logo-color.svg"
               alt="My Feet Podiatry"
-              width={520}
-              height={300}
+              width={760}
+              height={420}
               priority
-              className="h-auto w-[13.5rem] sm:w-[15rem]"
+              className="h-auto w-[17rem] sm:w-[20rem]"
             />
           </motion.div>
 

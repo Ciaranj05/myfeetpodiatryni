@@ -1,16 +1,16 @@
-<svg width="520" height="300" viewBox="0 0 520 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<svg width="760" height="420" viewBox="0 0 760 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">My Feet logo</title>
   <desc id="desc">My Feet Podiatry, Foot Health and Wellness logo</desc>
-  <g stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M174 112C196 126 228 115 250 92C270 70 278 33 301 26C317 22 331 31 330 47C329 68 303 76 286 70" />
-    <path d="M174 112C163 91 139 96 125 120C110 145 127 169 166 167C207 165 254 137 282 121" />
-    <path d="M284 70C300 56 331 65 333 84C335 101 310 108 289 98" />
-    <path d="M291 98C305 88 331 96 329 113C327 128 306 134 289 123" />
-    <path d="M288 123C302 116 321 122 320 137C319 150 301 154 287 144" />
-    <path d="M284 144C296 139 309 145 307 156C305 167 289 168 280 158" />
-    <path d="M248 92C238 119 240 144 258 153" />
+  <g stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M285 136C314 153 358 137 387 106C413 78 425 32 455 23C476 17 495 29 493 51C491 77 458 89 435 81" />
+    <path d="M285 136C270 109 238 116 220 148C200 181 224 214 276 211C331 208 394 171 431 150" />
+    <path d="M435 81C457 63 495 73 498 98C500 121 469 130 441 116" />
+    <path d="M443 116C462 102 495 114 493 136C491 156 465 163 442 148" />
+    <path d="M440 148C458 138 482 148 480 166C478 184 455 189 437 176" />
+    <path d="M433 176C448 170 465 178 462 193C459 207 439 209 426 197" />
+    <path d="M386 106C373 143 376 176 401 189" />
   </g>
-  <text x="168" y="225" fill="#FFFFFF" font-family="Manrope, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="82" font-weight="300" letter-spacing="-2">my</text>
-  <text x="282" y="225" fill="#FFFFFF" font-family="Manrope, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="82" font-weight="300" letter-spacing="-2">feet</text>
-  <text x="260" y="270" fill="#FFFFFF" text-anchor="middle" font-family="Manrope, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="4.8">PODIATRY • FOOT HEALTH • WELLNESS</text>
+  <text x="220" y="316" fill="#FFFFFF" font-family="Manrope, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="112" font-weight="300" letter-spacing="-3">my</text>
+  <text x="374" y="316" fill="#FFFFFF" font-family="Manrope, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="112" font-weight="300" letter-spacing="-3">feet</text>
+  <text x="380" y="377" fill="#FFFFFF" text-anchor="middle" font-family="Manrope, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="5.4">PODIATRY • FOOT HEALTH • WELLNESS</text>
 </svg>

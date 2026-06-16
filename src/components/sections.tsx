@@ -498,7 +498,7 @@ export function TreatmentAnchorNav() {
   return (
     <nav
       aria-label="Treatment sections"
-      className="sticky top-20 z-30 border-y border-border bg-white/90 px-5 py-3 backdrop-blur sm:px-8"
+      className="sticky top-24 z-30 border-y border-border bg-white/90 px-5 py-3 backdrop-blur sm:px-8"
     >
       <div className="mx-auto flex max-w-7xl gap-2 overflow-x-auto">
         {treatmentGroups.map((treatment) => (
