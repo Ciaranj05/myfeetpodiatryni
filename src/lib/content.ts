@@ -77,8 +77,8 @@ export const treatmentGroups = [
     summary: "Toenail cutting, corns, callus, hard skin, cracked heels and general foot health.",
     helpsWith: ["Thick or difficult nails", "Corns and callus", "Cracked heels", "Routine maintenance"],
     howItWorks:
-      "Your podiatrist trims and treats problem areas, then gives straightforward advice to help you stay comfortable between visits.",
-    outcome: "Feet that feel lighter, smoother and easier to manage day to day.",
+      "Your podiatrist trims nails, removes hard skin where needed and treats problem areas during the appointment.",
+    outcome: "Feet feel lighter, smoother and easier to manage day to day.",
     icon: Stethoscope,
   },
   {
@@ -86,30 +86,30 @@ export const treatmentGroups = [
     slug: "nail-skin-treatments",
     summary:
       "Ingrown toenails, fungal nails, verrucae, nail reconstruction and medical pedicures.",
-    helpsWith: ["Painful nail edges", "Fungal changes", "Verrucae", "Damaged or unsightly nails"],
+    helpsWith: ["Painful nail edges", "Fungal changes", "Verrucae"],
     howItWorks:
-      "The team identifies the likely cause, explains your options and provides in-clinic treatment where appropriate.",
-    outcome: "Relief from irritation and clearer guidance for healthier-looking nails and skin.",
+      "The team checks the nail or skin concern and talks through the most suitable in-clinic option.",
+    outcome: "Less irritation and a clearer route for healthier-looking nails and skin.",
     icon: Microscope,
   },
   {
     title: "Heel Pain & Plantar Fasciitis",
     slug: "heel-pain-plantar-fasciitis",
     summary: "Treatment for heel pain, foot pain and plantar fasciitis.",
-    helpsWith: ["First-step pain", "Arch discomfort", "Pain after walking", "Exercise-related flare-ups"],
+    helpsWith: ["First-step pain", "Arch discomfort", "Pain after walking"],
     howItWorks:
-      "Your clinician checks how pain is affecting movement and recommends treatment or exercises that fit your routine.",
-    outcome: "More confidence walking, working or staying active with less disruption from heel or arch pain.",
+      "Your clinician checks how symptoms affect walking and recommends treatment or exercises that fit your routine.",
+    outcome: "More confidence walking, working or staying active.",
     icon: HeartPulse,
   },
   {
     title: "Biomechanics & Orthotics",
     slug: "biomechanics-orthotics",
     summary: "Gait analysis, movement review and orthotic support.",
-    helpsWith: ["Recurring pain", "Lower limb strain", "Footwear problems", "Orthotic advice"],
+    helpsWith: ["Recurring pain", "Lower limb strain", "Footwear problems"],
     howItWorks:
-      "The team reviews how you move, what footwear you use and whether extra support such as orthotics may help.",
-    outcome: "Better support for everyday walking, work, sport or longer periods on your feet.",
+      "The team reviews movement, footwear and whether extra support such as orthotics may help.",
+    outcome: "Better support for walking, work, sport or longer periods on your feet.",
     icon: MoveRight,
   },
   {
@@ -118,8 +118,8 @@ export const treatmentGroups = [
     summary: "Modern treatment technology used for selected persistent pain presentations.",
     helpsWith: ["Longer-running heel pain", "Soft tissue irritation", "Pain that keeps returning"],
     howItWorks:
-      "If shockwave is suitable, treatment is delivered in clinic with clear advice on what to do between sessions.",
-    outcome: "A focused option for stubborn pain that has not settled with simpler measures.",
+      "If shockwave is suitable, treatment is delivered in clinic over a planned course.",
+    outcome: "A focused option for pain that has not settled with simpler measures.",
     icon: Waves,
   },
   {
@@ -129,18 +129,18 @@ export const treatmentGroups = [
       "Partial nail avulsion, total nail avulsion and verruca needling in a safe clinical setting.",
     helpsWith: ["Ingrown toenails", "Painful nail problems", "Verrucae needing needling"],
     howItWorks:
-      "The team explains the procedure, what to expect on the day and how to look after the area afterwards.",
-    outcome: "Professional treatment for problem nails or verrucae, with clear aftercare before you leave.",
+      "The team explains the procedure, what happens on the day and how to look after the area afterwards.",
+    outcome: "Targeted treatment for problem nails or verrucae, with clear aftercare before you leave.",
     icon: UserRoundCheck,
   },
   {
     title: "Medical Pedicure / Medi Pedi",
     slug: "medical-pedicure-medi-pedi",
     summary: "Cosmetic foot wellness including Medi Pedi, Medi Pedi Lux and warm paraffin wax.",
-    helpsWith: ["Dry skin", "Nail appearance", "Pre-holiday care", "Sandal-ready feet"],
+    helpsWith: ["Dry skin", "Nail appearance", "Pre-holiday care"],
     howItWorks:
-      "A podiatry-led appointment combines foot care with a polished, confidence-building finish.",
-    outcome: "Comfortable, refreshed feet that feel ready for holidays, sandals or everyday confidence.",
+      "A podiatry-led appointment combines practical foot care with a polished finish.",
+    outcome: "Comfortable, refreshed feet for holidays, sandals or everyday confidence.",
     icon: Sparkles,
   },
 ];

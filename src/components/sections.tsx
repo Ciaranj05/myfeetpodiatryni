@@ -14,7 +14,6 @@ import {
 import {
   clinic,
   careJourney,
-  faqs,
   imageLibrary,
   outcomes,
   reviews,
@@ -179,16 +178,16 @@ export function OutcomeSection() {
 
 export function TreatmentGrid({ detailed = false }: { detailed?: boolean }) {
   return (
-    <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+    <div className="grid gap-4 md:grid-cols-2 md:[grid-auto-rows:1fr] xl:grid-cols-3">
       {treatmentGroups.map((treatment, index) => {
         const Icon = treatment.icon;
         return (
-          <Reveal key={treatment.slug} delay={index * 0.035}>
+          <Reveal key={treatment.slug} delay={index * 0.035} className="h-full">
             <article
               id={treatment.slug}
-              className="group h-full rounded-lg border border-border bg-white p-7 shadow-[0_18px_55px_rgba(38,38,38,0.05)] transition hover:-translate-y-1 hover:border-primary/30"
+              className="group flex h-full flex-col rounded-lg border border-border bg-white p-6 shadow-[0_18px_55px_rgba(38,38,38,0.05)] transition hover:-translate-y-1 hover:border-primary/30 sm:p-7"
             >
-              <div className="mb-7 flex items-center justify-between">
+              <div className="mb-6 flex items-center justify-between">
                 <span className="flex size-12 items-center justify-center rounded-lg bg-[#e8f6f5] text-primary">
                   <Icon className="size-6" />
                 </span>
@@ -200,15 +199,17 @@ export function TreatmentGrid({ detailed = false }: { detailed?: boolean }) {
                   <ArrowRight className="size-5 transition group-hover:translate-x-1" />
                 </a>
               </div>
-              <h3 className="font-heading text-3xl leading-tight">{treatment.title}</h3>
+              <h3 className="min-h-[4.5rem] font-heading text-[1.7rem] leading-tight sm:text-3xl">
+                {treatment.title}
+              </h3>
               {detailed ? (
-                <div className="mt-7 space-y-5 border-t border-border pt-6 text-sm leading-7">
-                  <InfoBlock label="Helps with" items={treatment.helpsWith} />
+                <div className="mt-6 grid flex-1 content-start gap-5 border-t border-border pt-6 text-sm leading-7">
+                  <InfoBlock label="Helps with" items={treatment.helpsWith.slice(0, 3)} />
                   <InfoBlock label="In clinic" text={treatment.howItWorks} />
                   <InfoBlock label="Afterwards" text={treatment.outcome} />
                 </div>
               ) : (
-                <div className="mt-7 border-t border-border pt-6 text-sm leading-7">
+                <div className="mt-6 border-t border-border pt-6 text-sm leading-7">
                   <InfoBlock label="Helps with" items={treatment.helpsWith.slice(0, 3)} />
                 </div>
               )}
@@ -501,7 +502,7 @@ export function TreatmentAnchorNav() {
   return (
     <nav
       aria-label="Treatment sections"
-      className="sticky top-24 z-30 border-y border-border bg-white/90 px-5 py-3 backdrop-blur sm:px-8"
+      className="sticky top-28 z-30 border-y border-border bg-white/90 px-5 py-3 backdrop-blur sm:px-8"
     >
       <div className="mx-auto flex max-w-7xl gap-2 overflow-x-auto">
         {treatmentGroups.map((treatment) => (
@@ -638,110 +639,6 @@ export function MapSection() {
             </div>
           </div>
         </Reveal>
-      </div>
-    </SectionFrame>
-  );
-}
-
-export function ContactForm() {
-  return (
-    <SectionFrame>
-      <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-        <Reveal>
-          <SectionIntro
-            eyebrow="Contact"
-            title="Prefer a call back?"
-            text="Send the clinic your details and the team can follow up. For the fastest route, use online booking."
-          />
-          <p className="mt-6 rounded-lg border border-border bg-white p-5 text-sm leading-7 text-muted-foreground">
-            {operationalNotes.parking}
-          </p>
-        </Reveal>
-        <Reveal delay={0.08}>
-          <form
-            action={`mailto:${clinic.email}`}
-            className="grid gap-4 rounded-lg border border-border bg-white p-6 shadow-[0_24px_70px_rgba(38,38,38,0.06)]"
-          >
-            <div className="grid gap-4 sm:grid-cols-2">
-              <Field label="Name" name="name" />
-              <Field label="Phone" name="phone" type="tel" />
-            </div>
-            <Field label="Email" name="email" type="email" />
-            <label className="grid gap-2 text-sm font-semibold">
-              How can we help?
-              <textarea
-                id="message"
-                name="message"
-                rows={5}
-                aria-describedby="message-help"
-                className="rounded-lg border border-border bg-background px-4 py-3 text-sm font-normal outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/20"
-              />
-              <span id="message-help" className="text-xs font-normal text-muted-foreground">
-                Please avoid sharing urgent medical information in this form.
-              </span>
-            </label>
-            <button
-              type="submit"
-              className="mt-2 inline-flex h-12 items-center justify-center rounded-lg bg-primary px-6 text-sm font-semibold text-white transition hover:bg-[#579f99]"
-            >
-              Request Callback
-            </button>
-          </form>
-        </Reveal>
-      </div>
-    </SectionFrame>
-  );
-}
-
-function Field({
-  label,
-  name,
-  type = "text",
-}: {
-  label: string;
-  name: string;
-  type?: string;
-}) {
-  return (
-    <label htmlFor={name} className="grid gap-2 text-sm font-semibold">
-      {label}
-      <input
-        id={name}
-        name={name}
-        type={type}
-        autoComplete={name === "email" ? "email" : name === "phone" ? "tel" : "name"}
-        className="h-12 rounded-lg border border-border bg-background px-4 text-sm font-normal outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/20"
-      />
-    </label>
-  );
-}
-
-export function FAQSection() {
-  return (
-    <SectionFrame tone="stone">
-      <div className="mx-auto max-w-4xl">
-        <Reveal>
-          <SectionIntro
-            eyebrow="FAQ"
-            title="Clear answers before you book."
-            align="center"
-          />
-        </Reveal>
-        <div className="mt-10 divide-y divide-border rounded-lg border border-border bg-white">
-          {faqs.map((faq) => (
-            <details key={faq.question} className="group p-6">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 font-heading text-2xl">
-                {faq.question}
-                <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-background text-base text-primary transition group-open:rotate-45">
-                  +
-                </span>
-              </summary>
-              <p className="mt-4 max-w-2xl leading-7 text-muted-foreground">
-                {faq.answer}
-              </p>
-            </details>
-          ))}
-        </div>
       </div>
     </SectionFrame>
   );

@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "@/components/site-header";
 import {
   BookingCTA,
-  FAQSection,
   PageShell,
   SectionIntro,
   SectionFrame,
@@ -62,7 +61,6 @@ export default function TreatmentsPage() {
         <SectionFrame tone="stone" className="py-20">
           <TreatmentGrid detailed />
         </SectionFrame>
-        <FAQSection />
         <BookingCTA title="Book the right foot health appointment." />
       </PageShell>
       <SiteFooter />

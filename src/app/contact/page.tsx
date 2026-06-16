@@ -4,7 +4,6 @@ import { SiteFooter, SiteHeader } from "@/components/site-header";
 import {
   BookingCTA,
   ContactCards,
-  ContactForm,
   MapSection,
   PageShell,
   SectionIntro,
@@ -27,8 +26,8 @@ export default function ContactPage() {
             <div className="mx-auto max-w-5xl text-center">
               <SectionIntro
                 eyebrow="Contact"
-                title="Book online, call the clinic or send an enquiry."
-                text="Every route is designed to make booking clear and easy, whether you know what you need or want guidance from the team."
+                title="Book online, call the clinic or visit us in Ballymena."
+                text="Choose online booking for the quickest route, or contact the clinic directly if you would like to speak to the team first."
                 align="center"
               />
             </div>
@@ -38,7 +37,6 @@ export default function ContactPage() {
           </div>
         </section>
         <MapSection />
-        <ContactForm />
         <BookingCTA title="Ready to book your visit?" />
       </PageShell>
       <SiteFooter />
