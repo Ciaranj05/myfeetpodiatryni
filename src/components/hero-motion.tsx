@@ -19,7 +19,7 @@ export function HeroMotion() {
       initial={heroInitial}
       animate={{ opacity: 1 }}
       transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.08 }}
-      className="relative flex min-h-[calc(100svh-6rem)] items-center overflow-hidden border-b border-border bg-[#c9eeec] px-5 py-14 sm:px-8 lg:min-h-[42rem] lg:py-20"
+      className="relative flex min-h-[calc(100svh-6rem)] items-center overflow-hidden border-b border-border bg-[#c9eeec] px-5 py-16 sm:px-8 lg:min-h-[42rem] lg:py-24"
     >
       <motion.div
         initial={visualInitial}
@@ -41,12 +41,12 @@ export function HeroMotion() {
       </motion.div>
 
       <div className="relative z-10 mx-auto flex w-full max-w-[70rem] items-center">
-        <div className="max-w-[52rem] text-left">
+        <div className="max-w-[50rem] text-left">
           <motion.p
             initial={fadeUpInitial}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.42 }}
-            className="text-xs font-bold uppercase tracking-[0.34em] text-primary"
+            className="text-xs font-semibold uppercase tracking-[0.22em] text-primary"
           >
             Foot health and movement care in Ballymena
           </motion.p>
@@ -55,7 +55,7 @@ export function HeroMotion() {
             initial={fadeUpInitial}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.54 }}
-            className="mt-6 max-w-[50rem] font-heading text-[clamp(2.45rem,5.2vw,4.6rem)] font-semibold leading-[1.05] text-black"
+            className="mt-7 max-w-[48rem] font-heading text-[clamp(2.25rem,4.45vw,4.05rem)] font-medium leading-[1.12] text-[#263033]"
           >
             Helping you move comfortably and feel confident on your feet.
           </motion.h1>
@@ -64,7 +64,7 @@ export function HeroMotion() {
             initial={fadeUpInitial}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.68 }}
-            className="mt-7 max-w-[44rem] text-lg leading-8 text-[#253135] sm:text-xl sm:leading-9"
+            className="mt-8 max-w-[42rem] text-base leading-8 text-[#4d5a5f] sm:text-lg sm:leading-8"
           >
             My Feet Podiatry provides professional foot and lower limb care for people who want to stay active,
             comfortable and well looked after by an experienced local team.
@@ -74,19 +74,19 @@ export function HeroMotion() {
             initial={fadeUpInitial}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.82 }}
-            className="mt-9 flex flex-col gap-3 sm:flex-row"
+            className="mt-11 flex flex-col gap-3 sm:flex-row"
           >
             <a
               href={clinic.bookingUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex h-14 items-center justify-center rounded-lg bg-primary px-7 text-base font-bold text-white shadow-[0_14px_34px_rgba(109,184,178,0.28)] transition hover:bg-[#5aa8a2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-[#c9eeec]"
+              className="inline-flex h-14 items-center justify-center rounded-lg bg-primary px-7 text-base font-semibold text-white shadow-[0_14px_34px_rgba(109,184,178,0.24)] transition hover:bg-[#5aa8a2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-[#c9eeec]"
             >
               Book appointment
             </a>
             <a
               href={`tel:${clinic.phone}`}
-              className="inline-flex h-14 items-center justify-center gap-2 rounded-lg border border-black/20 bg-white/42 px-7 text-base font-bold text-black backdrop-blur-md transition hover:bg-white/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-2 focus-visible:ring-offset-[#c9eeec]"
+              className="inline-flex h-14 items-center justify-center gap-2 rounded-lg border border-[#263033]/18 bg-white/44 px-7 text-base font-semibold text-[#263033] backdrop-blur-md transition hover:bg-white/72 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#263033] focus-visible:ring-offset-2 focus-visible:ring-offset-[#c9eeec]"
             >
               <Phone className="h-4 w-4" aria-hidden="true" />
               Call clinic
