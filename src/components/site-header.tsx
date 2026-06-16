@@ -2,8 +2,8 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Menu, Phone, X } from "lucide-react";
-import { useState } from "react";
+import { ArrowUp, Menu, Phone, X } from "lucide-react";
+import { useEffect, useState } from "react";
 
 import { clinic, navItems } from "@/lib/content";
 import { cn } from "@/lib/utils";
@@ -37,7 +37,7 @@ export function SiteHeader() {
     <>
       <a
         href="#main-content"
-        className="sr-only z-[60] rounded-lg bg-white px-4 py-3 text-sm font-semibold text-foreground shadow focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+        className="pointer-events-none fixed left-4 top-4 z-[70] -translate-y-24 rounded-lg border border-border bg-white px-4 py-3 text-sm font-semibold text-foreground opacity-0 shadow-[0_18px_55px_rgba(38,38,38,0.14)] transition focus:pointer-events-auto focus:translate-y-0 focus:opacity-100 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"
       >
         Skip to content
       </a>
@@ -126,7 +126,52 @@ export function SiteHeader() {
         </a>
         <BookingLink className="ml-2 h-11" />
       </div>
+      <BackToTopButton />
     </>
+  );
+}
+
+function BackToTopButton() {
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const mobileQuery = window.matchMedia("(max-width: 768px)");
+
+    const updateVisibility = () => {
+      if (!mobileQuery.matches) {
+        setVisible(false);
+        return;
+      }
+
+      const scrollableDistance = document.documentElement.scrollHeight - window.innerHeight;
+      const threshold = Math.max(scrollableDistance * 0.3, 240);
+      setVisible(window.scrollY > threshold);
+    };
+
+    updateVisibility();
+    window.addEventListener("scroll", updateVisibility, { passive: true });
+    window.addEventListener("resize", updateVisibility);
+    mobileQuery.addEventListener("change", updateVisibility);
+
+    return () => {
+      window.removeEventListener("scroll", updateVisibility);
+      window.removeEventListener("resize", updateVisibility);
+      mobileQuery.removeEventListener("change", updateVisibility);
+    };
+  }, []);
+
+  return (
+    <button
+      type="button"
+      aria-label="Back to top"
+      onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      className={cn(
+        "fixed bottom-24 right-4 z-50 flex size-12 items-center justify-center rounded-full border border-white/70 bg-primary text-white shadow-[0_18px_44px_rgba(77,85,91,0.18)] transition duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background md:hidden",
+        visible ? "pointer-events-auto flex translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0",
+      )}
+    >
+      <ArrowUp className="size-5" aria-hidden="true" />
+    </button>
   );
 }
 
