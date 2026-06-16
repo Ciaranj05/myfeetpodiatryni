@@ -49,10 +49,10 @@ export function HeroMotion() {
             className="mb-28 rounded-[1.15rem] border border-white/72 bg-white/58 px-8 py-5 shadow-[0_24px_70px_rgba(77,85,91,0.12)] backdrop-blur-md sm:mb-32 lg:mb-36"
           >
             <Image
-              src="/brand/myfeet-logo-color.svg"
+              src="/brand/myfeet-logo-color.png"
               alt="My Feet Podiatry"
-              width={760}
-              height={420}
+              width={880}
+              height={600}
               priority
               className="h-auto w-[17rem] sm:w-[20rem]"
             />

@@ -45,11 +45,11 @@ export function SiteHeader() {
         <div className="mx-auto flex h-24 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
           <Link href="/" className="group flex min-w-0 items-center">
             <Image
-              src="/brand/myfeet-logo-color.svg"
+              src="/brand/myfeet-logo-color.png"
               alt="My Feet Podiatry"
               className="h-auto w-[8.75rem] sm:w-[9.5rem] lg:w-[10.25rem]"
-              width={760}
-              height={420}
+              width={880}
+              height={600}
               priority
             />
           </Link>
@@ -135,11 +135,11 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 sm:px-8 lg:grid-cols-[1.2fr_0.8fr_0.8fr]">
         <div>
           <Image
-            src="/brand/myfeet-logo-white.svg"
+            src="/brand/myfeet-logo-white.png"
             alt="My Feet Podiatry"
             className="h-auto w-[12rem] max-w-full"
-            width={760}
-            height={420}
+            width={880}
+            height={600}
           />
           <p className="mt-4 max-w-md text-sm leading-7 text-white/72">
             Expert foot and lower limb care in Ballymena, helping you stay active,
