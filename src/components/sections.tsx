@@ -204,10 +204,9 @@ export function TreatmentGrid({ detailed = false }: { detailed?: boolean }) {
               <p className="mt-4 leading-7 text-muted-foreground">{treatment.summary}</p>
               {detailed ? (
                 <div className="mt-7 space-y-5 border-t border-border pt-6 text-sm leading-7">
-                  <InfoBlock label="What it helps with" items={treatment.helpsWith} />
-                  <InfoBlock label="Who it is for" text={treatment.whoFor} />
-                  <InfoBlock label="How treatment works" text={treatment.howItWorks} />
-                  <InfoBlock label="Expected outcome" text={treatment.outcome} />
+                  <InfoBlock label="Helps with" items={treatment.helpsWith} />
+                  <InfoBlock label="What happens in clinic" text={treatment.howItWorks} />
+                  <InfoBlock label="What you can expect" text={treatment.outcome} />
                 </div>
               ) : null}
             </article>

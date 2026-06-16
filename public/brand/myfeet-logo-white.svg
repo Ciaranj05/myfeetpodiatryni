@@ -1,8 +1,16 @@
-<svg width="620" height="120" viewBox="0 0 620 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">myfeet logo</title>
+<svg width="520" height="300" viewBox="0 0 520 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">My Feet logo</title>
   <desc id="desc">My Feet Podiatry, Foot Health and Wellness logo</desc>
-  <path d="M18 24H112C106.7 48.4 87.9 62.5 63.7 62.5C39.6 62.5 23.5 48.4 18 24Z" fill="#FFFFFF"/>
-  <path d="M18 76H88C84.1 96.2 69.2 108 49 108C28.8 108 22 96.2 18 76Z" fill="#FFFFFF"/>
-  <text x="138" y="67" fill="#FFFFFF" font-family="Inter, Arial, Helvetica, sans-serif" font-size="70" font-weight="500" letter-spacing="-3">myfeet</text>
-  <text x="140" y="100" fill="#FFFFFF" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1.4">PODIATRY • FOOT HEALTH • WELLNESS</text>
+  <g stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M174 112C196 126 228 115 250 92C270 70 278 33 301 26C317 22 331 31 330 47C329 68 303 76 286 70" />
+    <path d="M174 112C163 91 139 96 125 120C110 145 127 169 166 167C207 165 254 137 282 121" />
+    <path d="M284 70C300 56 331 65 333 84C335 101 310 108 289 98" />
+    <path d="M291 98C305 88 331 96 329 113C327 128 306 134 289 123" />
+    <path d="M288 123C302 116 321 122 320 137C319 150 301 154 287 144" />
+    <path d="M284 144C296 139 309 145 307 156C305 167 289 168 280 158" />
+    <path d="M248 92C238 119 240 144 258 153" />
+  </g>
+  <text x="168" y="225" fill="#FFFFFF" font-family="Manrope, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="82" font-weight="300" letter-spacing="-2">my</text>
+  <text x="282" y="225" fill="#FFFFFF" font-family="Manrope, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="82" font-weight="300" letter-spacing="-2">feet</text>
+  <text x="260" y="270" fill="#FFFFFF" text-anchor="middle" font-family="Manrope, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="4.8">PODIATRY • FOOT HEALTH • WELLNESS</text>
 </svg>

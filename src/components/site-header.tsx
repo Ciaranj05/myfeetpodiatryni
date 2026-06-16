@@ -47,9 +47,9 @@ export function SiteHeader() {
             <Image
               src="/brand/myfeet-logo-color.svg"
               alt="My Feet Podiatry"
-              className="h-auto w-[13rem] max-w-[calc(100vw-7.5rem)] sm:w-[14rem]"
-              width={310}
-              height={60}
+              className="h-12 w-auto sm:h-14"
+              width={520}
+              height={300}
               priority
             />
           </Link>
@@ -137,9 +137,9 @@ export function SiteFooter() {
           <Image
             src="/brand/myfeet-logo-white.svg"
             alt="My Feet Podiatry"
-            className="h-16 w-auto max-w-full"
-            width={310}
-            height={60}
+            className="h-24 w-auto max-w-full"
+            width={520}
+            height={300}
           />
           <p className="mt-4 max-w-md text-sm leading-7 text-white/72">
             Expert foot and lower limb care in Ballymena, helping you stay active,

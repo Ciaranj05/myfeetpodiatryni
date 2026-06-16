@@ -36,30 +36,6 @@ export default function AboutPage() {
         </section>
         <TrustStrip />
         <FounderStory />
-        <section className="bg-[#e8f6f5] px-5 py-24 sm:px-8">
-          <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.8fr_1.2fr]">
-            <Reveal>
-              <SectionIntro
-                eyebrow="Philosophy"
-                title="Expert without being cold. Clinical without feeling clinical."
-              />
-            </Reveal>
-            <Reveal delay={0.08}>
-              <div className="space-y-5 text-lg leading-9 text-muted-foreground">
-                <p>
-                  The team combines specialist clinical knowledge with a
-                  patient-centred approach, tailoring care to each person and
-                  helping them maintain healthy, comfortable feet.
-                </p>
-                <p>
-                  Today the clinic cares for routine maintenance, specific
-                  conditions and expert foot health advice, with the same warm
-                  welcome that has shaped the practice since 2010.
-                </p>
-              </div>
-            </Reveal>
-          </div>
-        </section>
         <TeamGrid />
         <BookingCTA title="Meet the team in clinic." />
       </PageShell>

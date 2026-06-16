@@ -76,10 +76,9 @@ export const treatmentGroups = [
     slug: "routine-podiatry",
     summary: "Toenail cutting, corns, callus, hard skin, cracked heels and general foot health.",
     helpsWith: ["Thick nails", "Corns and callus", "Hard skin", "Cracked heels"],
-    whoFor: "Anyone who wants comfortable, well-maintained feet or needs help with routine foot care.",
     howItWorks:
-      "Your podiatrist checks your skin and nails, treats areas of concern and gives clear advice for ongoing comfort.",
-    outcome: "Feet that feel lighter, smoother and easier to live with day to day.",
+      "Your podiatrist checks your skin and nails, removes uncomfortable hard skin or corns where needed and talks you through simple ways to keep comfortable.",
+    outcome: "Feet that feel lighter, smoother and easier to manage day to day.",
     icon: Stethoscope,
   },
   {
@@ -88,10 +87,9 @@ export const treatmentGroups = [
     summary:
       "Ingrown toenails, fungal nails, verrucae, nail reconstruction and medical pedicures.",
     helpsWith: ["Ingrown toenails", "Fungal nails", "Verrucae", "Damaged nails"],
-    whoFor: "Patients with painful, changing or difficult nails and skin concerns needing professional care.",
     howItWorks:
-      "The team identifies the likely cause, discusses the most suitable options and provides treatment in clinic where appropriate.",
-    outcome: "Clearer advice, calmer symptoms and a plan that supports healthier feet.",
+      "The team looks at the nail or skin concern, explains the most suitable options and provides treatment in clinic where appropriate.",
+    outcome: "Relief from irritation, clearer guidance and support for healthier-looking nails and skin.",
     icon: Microscope,
   },
   {
@@ -99,10 +97,9 @@ export const treatmentGroups = [
     slug: "heel-pain-plantar-fasciitis",
     summary: "Treatment for heel pain, foot pain and plantar fasciitis.",
     helpsWith: ["Morning heel pain", "Arch pain", "Pain after walking", "Foot strain"],
-    whoFor: "Active adults, walkers, runners and anyone whose foot pain is limiting daily movement.",
     howItWorks:
-      "Your clinician listens to your symptoms, checks how the pain is affecting movement and recommends treatment, exercises or onward options.",
-    outcome: "Clearer advice and a practical route back to more comfortable movement.",
+      "Your clinician listens to your symptoms, checks how pain is affecting movement and recommends treatment or exercises that fit your routine.",
+    outcome: "More confidence walking, working or staying active with less disruption from heel or arch pain.",
     icon: HeartPulse,
   },
   {
@@ -110,10 +107,9 @@ export const treatmentGroups = [
     slug: "biomechanics-orthotics",
     summary: "Gait analysis, movement review and orthotic support.",
     helpsWith: ["Gait concerns", "Recurring foot pain", "Lower limb strain", "Support needs"],
-    whoFor: "People who need a deeper look at how their feet and lower limbs move.",
     howItWorks:
-      "The team reviews movement, footwear and symptoms, then advises on support strategies including orthotics where suitable.",
-    outcome: "More informed movement, better support and a plan designed around your needs.",
+      "The team reviews movement, footwear and symptoms, then advises on support options including orthotics where suitable.",
+    outcome: "Better support for everyday walking, work, sport or longer periods on your feet.",
     icon: MoveRight,
   },
   {
@@ -121,10 +117,9 @@ export const treatmentGroups = [
     slug: "shockwave-therapy",
     summary: "Modern treatment technology used for selected persistent pain presentations.",
     helpsWith: ["Persistent heel pain", "Soft tissue irritation", "Stubborn symptoms"],
-    whoFor: "Patients whose symptoms may benefit from a technology-led treatment option.",
     howItWorks:
-      "The team checks suitability first, then treatment is delivered in a clean, clinical setting with advice for recovery.",
-    outcome: "A structured treatment pathway for selected longer-running pain concerns.",
+      "The team checks suitability first, then delivers treatment in a clean clinical setting with clear advice for recovery.",
+    outcome: "A focused option for stubborn pain that has not settled with simpler measures.",
     icon: Waves,
   },
   {
@@ -133,10 +128,9 @@ export const treatmentGroups = [
     summary:
       "Partial nail avulsion, total nail avulsion and verruca needling in a safe clinical setting.",
     helpsWith: ["Painful ingrown toenails", "Problematic nails", "Stubborn verrucae"],
-    whoFor: "Patients who need more targeted treatment after discussion of options.",
     howItWorks:
       "The team explains suitability, procedure steps and aftercare before any minor surgical treatment is planned.",
-    outcome: "Professional care for problems that need a more targeted clinical approach.",
+    outcome: "Professional treatment for problem nails or verrucae, with clear aftercare before you leave.",
     icon: UserRoundCheck,
   },
   {
@@ -144,10 +138,9 @@ export const treatmentGroups = [
     slug: "medical-pedicure-medi-pedi",
     summary: "Cosmetic foot wellness including Medi Pedi, Medi Pedi Lux and warm paraffin wax.",
     helpsWith: ["Dry skin", "Nail appearance", "Pre-holiday care", "Foot confidence"],
-    whoFor: "Patients who want feet that feel cared for, comfortable and sandal ready.",
     howItWorks:
       "A podiatry-led wellness appointment blends clinical care with a polished, confidence-building finish.",
-    outcome: "Comfortable, refreshed feet with a softer wellness clinic experience.",
+    outcome: "Comfortable, refreshed feet that feel ready for holidays, sandals or everyday confidence.",
     icon: Sparkles,
   },
 ];
@@ -161,7 +154,7 @@ export const careJourney = [
   {
     step: "02",
     title: "Talk through your concern",
-    text: "Your clinician listens, checks your feet or lower limb concern and explains the treatment options in plain language.",
+    text: "Your clinician listens, checks your feet or lower limb concern and explains the treatment options.",
   },
   {
     step: "03",
