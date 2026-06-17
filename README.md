@@ -27,6 +27,16 @@ npm run lint
 npm run build
 ```
 
+## Analytics
+
+Analytics are disabled until tracking IDs are provided through environment variables:
+
+```bash
+NEXT_PUBLIC_GA_MEASUREMENT_ID=
+NEXT_PUBLIC_GTM_ID=
+NEXT_PUBLIC_CLARITY_PROJECT_ID=
+```
+
 ## Key Links
 
 - Booking: https://my-feet-podiatry.au1.cliniko.com/bookings#service
