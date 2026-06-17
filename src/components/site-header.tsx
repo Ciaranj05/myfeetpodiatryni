@@ -42,15 +42,15 @@ export function SiteHeader() {
         Skip to content
       </a>
       <header className="sticky top-0 z-50 border-b border-[#d7efed]/80 bg-[#f5fbfb]/88 shadow-[0_1px_0_rgba(109,184,178,0.06)] backdrop-blur-xl">
-        <div className="mx-auto flex min-h-28 max-w-7xl items-center justify-between gap-4 px-5 py-3 sm:px-8">
-          <Link href="/" className="group relative flex h-16 w-48 shrink-0 items-center sm:h-20 sm:w-60 lg:w-72">
+        <div className="mx-auto flex min-h-28 max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:gap-4 sm:px-8">
+          <Link href="/" className="group relative flex h-[4.5rem] w-56 shrink-0 items-center sm:h-20 sm:w-64 lg:w-72">
             <Image
               src="/brand/myfeet-logo-color.png"
               alt="My Feet Podiatry"
               className="h-full w-full object-contain object-left"
               width={1800}
               height={565}
-              sizes="(min-width: 1024px) 18rem, (min-width: 640px) 15rem, 12rem"
+              sizes="(min-width: 1024px) 18rem, (min-width: 640px) 16rem, 14rem"
               priority
             />
           </Link>
