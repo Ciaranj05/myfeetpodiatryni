@@ -214,7 +214,7 @@ export const faqs = [
   {
     question: "How do I book an appointment?",
     answer:
-      "Use the online booking link to choose an appointment through Cliniko, or call the Ballymena clinic if you would like to speak to the team first.",
+      "Use the online booking link to choose a convenient appointment time, or call the Ballymena clinic if you would like to speak to the team first.",
   },
   {
     question: "Do you treat ingrown toenails?",

@@ -537,7 +537,8 @@ export function ContactCards() {
       <ContactCard
         icon={CalendarCheck}
         label="Online booking"
-        value="Cliniko booking"
+        value="Book an appointment"
+        text="Choose a convenient appointment time online."
         href={clinic.bookingUrl}
       />
     </div>
@@ -548,11 +549,13 @@ function ContactCard({
   icon: Icon,
   label,
   value,
+  text,
   href,
 }: {
   icon: LucideIcon;
   label: string;
   value: string;
+  text?: string;
   href: string;
 }) {
   return (
@@ -567,6 +570,7 @@ function ContactCard({
         {label}
       </p>
       <p className="mt-2 font-heading text-2xl">{value}</p>
+      {text ? <p className="mt-3 text-sm leading-6 text-muted-foreground">{text}</p> : null}
     </a>
   );
 }
