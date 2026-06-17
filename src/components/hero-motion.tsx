@@ -48,7 +48,7 @@ export function HeroMotion() {
             transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.42 }}
             className="text-xs font-semibold uppercase tracking-[0.22em] text-primary"
           >
-            Foot health and movement care in Ballymena
+            Foot health & podiatry care in Ballymena
           </motion.p>
 
           <motion.h1

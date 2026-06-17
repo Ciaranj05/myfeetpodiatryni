@@ -18,7 +18,7 @@ export const clinic = {
   name: "My Feet Podiatry",
   legalName: "My Feet NI",
   tagline:
-    "Premium foot health and movement care in Ballymena, helping you move comfortably, stay active and enjoy life with healthy feet.",
+    "Premium foot health and podiatry care in Ballymena, helping you move comfortably, stay active and enjoy life with healthy feet.",
   address: {
     street: "31 Greenvale Street",
     locality: "Ballymena",
@@ -139,7 +139,7 @@ export const treatmentGroups = [
     summary: "Cosmetic foot wellness including Medi Pedi, Medi Pedi Lux and warm paraffin wax.",
     helpsWith: ["Dry skin", "Nail appearance", "Pre-holiday care"],
     howItWorks:
-      "A podiatry-led appointment combines practical foot care with a polished finish.",
+      "A podiatry-led appointment combining expert foot care with an aesthetic focus, leaving feet healthy, comfortable and refreshed.",
     outcome: "Comfortable, refreshed feet for holidays, sandals or everyday confidence.",
     icon: Sparkles,
   },

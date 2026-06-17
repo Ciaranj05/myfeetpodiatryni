@@ -27,7 +27,7 @@ export default function AboutPage() {
             <div className="mx-auto max-w-5xl text-center">
               <SectionIntro
                 eyebrow="About"
-                title="A Ballymena clinic built on professional care, local trust and long relationships."
+                title="A Ballymena clinic built on professional care."
                 text="My Feet Podiatry was founded by Maria Kearney with a vision to provide professional, friendly and accessible foot care to patients throughout Ballymena and the surrounding areas."
                 align="center"
               />

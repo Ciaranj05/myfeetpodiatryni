@@ -319,7 +319,7 @@ export function FounderStory({ compact = false }: { compact?: boolean }) {
         <Reveal delay={0.08}>
           <Eyebrow>Founder story</Eyebrow>
           <h2 className="font-heading text-4xl leading-[1.05] sm:text-5xl">
-            Built in Ballymena by Maria Kearney, with care at the centre.
+            Built in Ballymena by Maria Kearney.
           </h2>
           <div className="mt-6 space-y-5 text-base leading-8 text-muted-foreground">
             <p>
@@ -389,7 +389,7 @@ export function ReviewCarousel() {
         <Reveal>
           <SectionIntro
             eyebrow="Patient reviews"
-            title="Trusted by patients who value professional, human care."
+            title="Trusted by patients who value professional care."
             text="Patients regularly mention friendly care, clear advice and relief from painful foot problems."
             align="center"
           />
