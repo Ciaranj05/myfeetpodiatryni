@@ -23,7 +23,7 @@ export const clinic = {
     street: "31 Greenvale Street",
     locality: "Ballymena",
     region: "Co. Antrim",
-    postalCode: "BT52 1UL",
+    postalCode: "BT43 6AR",
     country: "United Kingdom",
   },
   phone: "02825654625",
@@ -229,7 +229,7 @@ export const faqs = [
   {
     question: "Where is the clinic?",
     answer:
-      "My Feet Podiatry is at 31 Greenvale Street, Ballymena, Co. Antrim, BT52 1UL.",
+      "My Feet Podiatry is at 31 Greenvale Street, Ballymena, Co. Antrim, BT43 6AR.",
   },
 ];
 
