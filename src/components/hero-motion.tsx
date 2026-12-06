@@ -2,6 +2,7 @@
 
 import { Phone } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
+import { useState } from "react";
 
 import { clinic } from "@/lib/content";
 
@@ -9,6 +10,7 @@ const heroEase = [0.25, 0.1, 0.25, 1] as const;
 
 export function HeroMotion() {
   const reduceMotion = useReducedMotion();
+  const [snowPaused, setSnowPaused] = useState(false);
 
   const heroInitial = reduceMotion ? false : { opacity: 0 };
   const fadeUpInitial = reduceMotion ? false : { opacity: 0, y: 14 };
@@ -40,6 +42,40 @@ export function HeroMotion() {
         <span className="myfeet-motion-graphic__veil" />
       </motion.div>
 
+      <style>{`
+        @keyframes myfeet-christmas-snowfall {
+          from { transform: translate3d(0, -4vh, 0); }
+          to { transform: translate3d(32px, max(110vh, 50rem), 0); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .myfeet-christmas-snowflake { animation: none !important; }
+          .myfeet-christmas-snow, .myfeet-christmas-snow-toggle { display: none; }
+        }
+      `}</style>
+      {!reduceMotion && (
+        <div className="myfeet-christmas-snow pointer-events-none absolute inset-0 z-[6] overflow-hidden" aria-hidden="true">
+          {Array.from({ length: 52 }, (_, index) => {
+            const size = 2 + (index % 5) * 1.2;
+            const duration = 11 + (index % 9);
+            return (
+              <span
+                key={index}
+                className="myfeet-christmas-snowflake absolute top-0 rounded-full bg-white"
+                style={{
+                  left: `${(index * 37.71) % 100}%`,
+                  width: size,
+                  height: size,
+                  opacity: 0.45 + (index % 5) * 0.11,
+                  animation: `myfeet-christmas-snowfall ${duration}s linear -${(index * 1.73) % duration}s infinite`,
+                  animationPlayState: snowPaused ? "paused" : "running",
+                  filter: index % 4 === 0 ? "blur(0.7px)" : undefined,
+                }}
+              />
+            );
+          })}
+        </div>
+      )}
+
       <div className="relative z-10 mx-auto flex w-full max-w-[70rem] items-center">
         <div className="max-w-[50rem] text-left">
           <motion.p
@@ -57,7 +93,12 @@ export function HeroMotion() {
             transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.54 }}
             className="mt-7 max-w-[48rem] font-heading text-[clamp(2.25rem,4.45vw,4.05rem)] font-medium leading-[1.12] text-[#263033]"
           >
-            Helping you move comfortably and feel confident on your feet.
+            <span className="inline-block"><span className="relative">H<svg aria-hidden="true" focusable="false" viewBox="0 0 84 60" className="pointer-events-none absolute -left-[0.21em] -top-[0.42em] h-[0.65em] w-[0.91em] -rotate-12 overflow-visible" fill="none">
+              <path d="M12 43C17 23 26 5 42 5C57 5 62 20 75 24L64 33C57 28 53 24 50 22L53 44Z" fill="#c52736" />
+              <path d="M20 40C25 22 31 13 42 9C34 20 37 31 35 43Z" fill="#e64d56" />
+              <rect x="8" y="38" width="49" height="13" rx="6.5" fill="#fff" stroke="#e4e7e7" strokeWidth="1" />
+              <circle cx="75" cy="27" r="8" fill="#fff" stroke="#e4e7e7" strokeWidth="1" />
+            </svg></span>elping</span> you move comfortably and feel confident on your feet.
           </motion.h1>
 
           <motion.p
@@ -94,6 +135,15 @@ export function HeroMotion() {
           </motion.div>
         </div>
       </div>
+      {!reduceMotion && (
+        <button
+          type="button"
+          className="myfeet-christmas-snow-toggle absolute bottom-4 right-5 z-20 rounded-md bg-white/80 px-3 py-2 text-xs font-medium text-[#263033] focus-visible:outline-2 focus-visible:outline-offset-2"
+          onClick={() => setSnowPaused((paused) => !paused)}
+        >
+          {snowPaused ? "Resume snow" : "Pause snow"}
+        </button>
+      )}
     </motion.section>
   );
 }
