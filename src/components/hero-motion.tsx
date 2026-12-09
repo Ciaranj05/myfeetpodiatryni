@@ -24,6 +24,7 @@ export function HeroMotion() {
   const visualInitial = reduceMotion ? false : { opacity: 0, scale: 1.02 };
 
   return (
+    <>
     <motion.section
       initial={heroInitial}
       animate={{ opacity: 1 }}
@@ -159,5 +160,17 @@ export function HeroMotion() {
         </button>
       )}
     </motion.section>
+    {christmas && (
+      <section aria-labelledby="christmas-greeting" className="border-b border-[#d9bd85]/45 bg-[#faf7f0] px-5 py-10 text-center sm:px-8 sm:py-12">
+        <div className="mx-auto max-w-2xl">
+          <span aria-hidden="true" className="text-xl text-[#a18554]">✧</span>
+          <h2 id="christmas-greeting" className="mt-2 font-heading text-3xl font-medium text-[#681f2d] sm:text-4xl">Merry Christmas</h2>
+          <p className="mt-4 text-base leading-7 text-[#4d5559]">Wishing all our wonderful patients a Merry Christmas and a happy, healthy New Year.</p>
+          <p className="mt-5 font-heading text-lg italic text-[#681f2d]">Maria, Molly, Victoria, Christie &amp; Riona</p>
+          <p className="mt-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#82776a]">With love from the My Feet Team</p>
+        </div>
+      </section>
+    )}
+    </>
   );
 }
