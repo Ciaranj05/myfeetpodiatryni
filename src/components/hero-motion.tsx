@@ -13,7 +13,7 @@ export function HeroMotion() {
   const [snowPaused, setSnowPaused] = useState(false);
   const [christmas, setChristmas] = useState(false);
   useEffect(() => {
-    const update = () => setChristmas(Date.now() >= Date.parse("2026-12-09T00:00:00Z") && Date.now() < Date.parse("2026-12-26T00:00:00Z"));
+    const update = () => setChristmas(Date.now() >= Date.parse("2026-12-09T00:00:00Z") && Date.now() < Date.parse("2026-12-31T00:00:00Z"));
     update();
     const timer = window.setInterval(update, 60_000);
     return () => window.clearInterval(timer);
