@@ -137,7 +137,7 @@ function ChristmasVoucherBanner() {
 
   useEffect(() => {
     const start = Date.parse("2026-12-09T00:00:00Z");
-    const end = Date.parse("2026-12-26T00:00:00Z");
+    const end = Date.parse("2026-12-31T00:00:00Z");
     const update = () => {
       const now = Date.now();
       setVisible(now >= start && now < end);
