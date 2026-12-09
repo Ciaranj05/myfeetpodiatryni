@@ -51,8 +51,10 @@ export function HeroMotion() {
 
       <style>{`
         @keyframes myfeet-christmas-snowfall {
-          from { transform: translate3d(0, -4vh, 0); }
-          to { transform: translate3d(32px, max(110vh, 50rem), 0); }
+          0% { transform: translate3d(0, -4vh, 0); }
+          33% { transform: translate3d(18px, 34vh, 0); }
+          66% { transform: translate3d(-12px, 72vh, 0); }
+          100% { transform: translate3d(30px, max(110vh, 50rem), 0); }
         }
         @media (prefers-reduced-motion: reduce) {
           .myfeet-christmas-snowflake { animation: none !important; }
@@ -61,21 +63,24 @@ export function HeroMotion() {
       `}</style>
       {christmas && !reduceMotion && (
         <div className="myfeet-christmas-snow pointer-events-none absolute inset-0 z-[6] overflow-hidden" aria-hidden="true">
-          {Array.from({ length: 52 }, (_, index) => {
-            const size = 2 + (index % 5) * 1.2;
-            const duration = 11 + (index % 9);
+          {Array.from({ length: 96 }, (_, index) => {
+            const size = 3 + (index % 7) * 1.4;
+            const position = (index * 37.71) % 100;
+            const foreground = index % 7 === 0;
+            const duration = 13 + (index % 10);
             return (
               <span
                 key={index}
                 className="myfeet-christmas-snowflake absolute top-0 rounded-full bg-white"
                 style={{
-                  left: `${(index * 37.71) % 100}%`,
+                  left: `${index % 3 === 0 ? position : position < 50 ? position * 0.65 : 100 - (100 - position) * 0.65}%`,
                   width: size,
                   height: size,
-                  opacity: 0.45 + (index % 5) * 0.11,
+                  opacity: 0.72 + (index % 5) * 0.07,
+                  boxShadow: foreground ? "0 0 5px rgba(255,255,255,0.65)" : "0 0 2px rgba(72,119,120,0.24)",
                   animation: `myfeet-christmas-snowfall ${duration}s linear -${(index * 1.73) % duration}s infinite`,
                   animationPlayState: snowPaused ? "paused" : "running",
-                  filter: index % 4 === 0 ? "blur(0.7px)" : undefined,
+                  filter: foreground ? "blur(1.1px)" : undefined,
                 }}
               />
             );
