@@ -43,6 +43,7 @@ export const navItems = [
   { href: "/about", label: "About" },
   { href: "/treatments", label: "Treatments" },
   { href: "/contact", label: "Contact" },
+  { href: "https://my-feet-gift-vouchers.turfymuffin1.chatgpt.site/", label: "Gift Vouchers" },
 ];
 
 export const trustItems = [
