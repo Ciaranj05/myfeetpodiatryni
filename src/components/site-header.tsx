@@ -152,7 +152,7 @@ function ChristmasVoucherBanner() {
   return (
     <aside aria-label="Christmas gift vouchers" className="relative overflow-hidden border-b border-[#b89760] bg-[#681f2d] text-white">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_10%_0%,#a34849_0%,transparent_55%)]" />
-      <div className="relative mx-auto flex max-w-7xl flex-col items-center justify-center gap-3 px-5 py-4 text-center sm:flex-row sm:gap-6 sm:px-8 sm:py-5 sm:text-left">
+      <div className="relative mx-auto flex max-w-7xl flex-col items-center justify-center gap-3 px-5 py-5 text-center sm:flex-row sm:gap-6 sm:px-8 sm:py-7 sm:text-left">
         <div className="flex items-center gap-3">
           <span className="flex size-11 shrink-0 items-center justify-center rounded-full border border-[#d9bd85]/65 bg-white/10 text-[#f3d9a2]">
             <Gift aria-hidden="true" className="size-6" />
