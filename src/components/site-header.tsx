@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUp, Menu, Phone, X } from "lucide-react";
+import { ArrowUp, Gift, Menu, Phone, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import { clinic, navItems } from "@/lib/content";
@@ -115,6 +115,7 @@ export function SiteHeader() {
           </div>
         ) : null}
       </header>
+      <ChristmasVoucherBanner />
 
       <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-border bg-white/95 p-3 shadow-[0_-18px_40px_rgba(38,38,38,0.08)] backdrop-blur lg:hidden">
         <a
@@ -128,6 +129,45 @@ export function SiteHeader() {
       </div>
       <BackToTopButton />
     </>
+  );
+}
+
+function ChristmasVoucherBanner() {
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const start = Date.parse("2026-12-09T00:00:00Z");
+    const end = Date.parse("2026-12-26T00:00:00Z");
+    const update = () => {
+      const now = Date.now();
+      setVisible(now >= start && now < end);
+    };
+    update();
+    const timer = window.setInterval(update, 60_000);
+    return () => window.clearInterval(timer);
+  }, []);
+
+  if (!visible) return null;
+
+  return (
+    <aside aria-label="Christmas gift vouchers" className="relative overflow-hidden border-b border-[#b89760] bg-[#681f2d] text-white">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_10%_0%,#a34849_0%,transparent_55%)]" />
+      <div className="relative mx-auto flex max-w-7xl flex-col items-center justify-center gap-3 px-5 py-4 text-center sm:flex-row sm:gap-6 sm:px-8 sm:py-5 sm:text-left">
+        <div className="flex items-center gap-3">
+          <span className="flex size-11 shrink-0 items-center justify-center rounded-full border border-[#d9bd85]/65 bg-white/10 text-[#f3d9a2]">
+            <Gift aria-hidden="true" className="size-6" />
+          </span>
+          <div>
+            <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#f3d9a2]">Christmas at My Feet</p>
+            <p className="text-lg font-semibold leading-tight sm:text-xl">Give the gift of feeling good.</p>
+            <p className="mt-1 text-xs text-white/90 sm:text-sm">Digital gift vouchers, delivered by email. Valid for 12 months.</p>
+          </div>
+        </div>
+        <a href="https://my-feet-gift-vouchers.turfymuffin1.chatgpt.site/#purchase" className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-lg bg-[#f3d9a2] px-6 py-2 text-sm font-semibold text-[#681f2d] transition hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#681f2d]">
+          Shop Christmas Gift Vouchers
+        </a>
+      </div>
+    </aside>
   );
 }
 
