@@ -1,8 +1,8 @@
 "use client";
 
-import { Phone } from "lucide-react";
+import { Gift, Phone } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { clinic } from "@/lib/content";
 
@@ -11,6 +11,13 @@ const heroEase = [0.25, 0.1, 0.25, 1] as const;
 export function HeroMotion() {
   const reduceMotion = useReducedMotion();
   const [snowPaused, setSnowPaused] = useState(false);
+  const [christmas, setChristmas] = useState(false);
+  useEffect(() => {
+    const update = () => setChristmas(Date.now() >= Date.parse("2026-12-09T00:00:00Z") && Date.now() < Date.parse("2026-12-26T00:00:00Z"));
+    update();
+    const timer = window.setInterval(update, 60_000);
+    return () => window.clearInterval(timer);
+  }, []);
 
   const heroInitial = reduceMotion ? false : { opacity: 0 };
   const fadeUpInitial = reduceMotion ? false : { opacity: 0, y: 14 };
@@ -52,7 +59,7 @@ export function HeroMotion() {
           .myfeet-christmas-snow, .myfeet-christmas-snow-toggle { display: none; }
         }
       `}</style>
-      {!reduceMotion && (
+      {christmas && !reduceMotion && (
         <div className="myfeet-christmas-snow pointer-events-none absolute inset-0 z-[6] overflow-hidden" aria-hidden="true">
           {Array.from({ length: 52 }, (_, index) => {
             const size = 2 + (index % 5) * 1.2;
@@ -93,12 +100,7 @@ export function HeroMotion() {
             transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.54 }}
             className="mt-7 max-w-[48rem] font-heading text-[clamp(2.25rem,4.45vw,4.05rem)] font-medium leading-[1.12] text-[#263033]"
           >
-            <span className="inline-block"><span className="relative">H<svg aria-hidden="true" focusable="false" viewBox="0 0 84 60" className="pointer-events-none absolute -left-[0.21em] -top-[0.42em] h-[0.65em] w-[0.91em] -rotate-12 overflow-visible" fill="none">
-              <path d="M12 43C17 23 26 5 42 5C57 5 62 20 75 24L64 33C57 28 53 24 50 22L53 44Z" fill="#c52736" />
-              <path d="M20 40C25 22 31 13 42 9C34 20 37 31 35 43Z" fill="#e64d56" />
-              <rect x="8" y="38" width="49" height="13" rx="6.5" fill="#fff" stroke="#e4e7e7" strokeWidth="1" />
-              <circle cx="75" cy="27" r="8" fill="#fff" stroke="#e4e7e7" strokeWidth="1" />
-            </svg></span>elping</span> you move comfortably and feel confident on your feet.
+            Helping you move comfortably and feel confident on your feet.
           </motion.h1>
 
           <motion.p
@@ -115,7 +117,7 @@ export function HeroMotion() {
             initial={fadeUpInitial}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: reduceMotion ? 0 : 0.4, ease: heroEase, delay: reduceMotion ? 0 : 0.82 }}
-            className="mt-11 flex flex-col gap-3 sm:flex-row"
+            className="mt-11 flex flex-col gap-3 sm:flex-row sm:flex-wrap"
           >
             <a
               href={clinic.bookingUrl}
@@ -132,10 +134,17 @@ export function HeroMotion() {
               <Phone className="h-4 w-4" aria-hidden="true" />
               Call clinic
             </a>
+            <a
+              href="https://my-feet-gift-vouchers.turfymuffin1.chatgpt.site/#purchase"
+              className={`inline-flex h-14 items-center justify-center gap-2 rounded-lg px-7 text-base font-semibold text-white transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 ${christmas ? "bg-[#842b3b] hover:bg-[#681f2d]" : "bg-primary hover:bg-[#5aa8a2]"}`}
+            >
+              <Gift className={`size-5 ${christmas ? "text-[#f3d9a2]" : "text-white"}`} aria-hidden="true" />
+              {christmas ? "Christmas Gift Vouchers" : "Gift Vouchers"}
+            </a>
           </motion.div>
         </div>
       </div>
-      {!reduceMotion && (
+      {christmas && !reduceMotion && (
         <button
           type="button"
           className="myfeet-christmas-snow-toggle absolute bottom-4 right-5 z-20 rounded-md bg-white/80 px-3 py-2 text-xs font-medium text-[#263033] focus-visible:outline-2 focus-visible:outline-offset-2"
